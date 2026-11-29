@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-11-28T01:06:49.806Z",
+  "generatedAt": "2026-11-29T05:43:29.178Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -995,34 +995,6 @@
       "peakHours": null
     },
     {
-      "model": "Gemini 4 Argon",
-      "provider": "opencode-go",
-      "modelId": "gemini-4-argon",
-      "score": null,
-      "priceUsdPerSession": 4.501199,
-      "mpPerSession": 15004,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 6,
-      "inputPerM": 2,
-      "outputPerM": 10,
-      "cacheReadPerM": 0.1,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.369,
-        "cacheRead": 0.3933,
-        "cacheWrite": 0,
-        "output": 0.2377
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "Step 5 Preview",
       "provider": "opencode-go",
       "modelId": "step-5-preview",
@@ -1042,6 +1014,34 @@
         "cacheRead": 0.6126,
         "cacheWrite": 0,
         "output": 0.1
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "provider": "opencode-go",
+      "modelId": "gemini-4-argon",
+      "score": null,
+      "priceUsdPerSession": 9.002398,
+      "mpPerSession": 30007.99,
+      "quotaUsd": 30,
+      "multiplier": 2,
+      "walletMultiplier": 3,
+      "sessionsPerMonth": 3,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.369,
+        "cacheRead": 0.3933,
+        "cacheWrite": 0,
+        "output": 0.2377
       },
       "matchedBenchmarkName": null,
       "similarity": 0,
@@ -1274,8 +1274,15 @@
     }
   ],
   "changes": {
-    "vs": "2026-11-27",
+    "vs": "2026-11-28",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "price",
+        "model": "Gemini 4 Argon",
+        "from": 4.501199,
+        "to": 9.002398
+      }
+    ]
   }
 }

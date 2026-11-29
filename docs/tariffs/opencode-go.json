@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-11-25T16:49:45.448Z",
+  "generatedAt": "2026-11-29T05:43:29.178Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -467,9 +467,9 @@
       "model": "Gemini 4 Argon",
       "provider": "opencode-go",
       "modelId": "gemini-4-argon",
-      "inputPerM": 2,
-      "outputPerM": 10,
-      "cacheReadPerM": 0.1,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
       "cacheWritePerM": 0,
       "quotaUsd": 30,
       "peakHours": null
