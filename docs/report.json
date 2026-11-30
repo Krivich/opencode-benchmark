@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-11-29T05:43:29.178Z",
+  "generatedAt": "2026-11-30T06:19:05.397Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1274,15 +1274,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-11-28",
+    "vs": "2026-11-29",
     "benchmarkIssueChanged": false,
-    "items": [
-      {
-        "kind": "price",
-        "model": "Gemini 4 Argon",
-        "from": 4.501199,
-        "to": 9.002398
-      }
-    ]
+    "items": []
   }
 }
