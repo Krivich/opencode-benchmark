@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-11-30T06:19:05.397Z",
+  "generatedAt": "2026-12-01T01:06:51.369Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -603,6 +603,34 @@
       "peakHours": null
     },
     {
+      "model": "Hy4 flash",
+      "provider": "opencode-go",
+      "modelId": "hy4-flash",
+      "score": null,
+      "priceUsdPerSession": 0.141307,
+      "mpPerSession": 141.31,
+      "quotaUsd": 100,
+      "multiplier": 0.6,
+      "walletMultiplier": 10,
+      "sessionsPerMonth": 707,
+      "inputPerM": 0.07,
+      "outputPerM": 0.281,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.4114,
+        "cacheRead": 0.3758,
+        "cacheWrite": 0,
+        "output": 0.2128
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "Muse Spark 1.2 Contributor",
       "provider": "opencode-go",
       "modelId": "muse-spark-1.2-contributor",
@@ -939,34 +967,6 @@
       "peakHours": null
     },
     {
-      "model": "Kimi K2.7 Code",
-      "provider": "opencode-go",
-      "modelId": "kimi-k2.7-code",
-      "score": null,
-      "priceUsdPerSession": 4.580389,
-      "mpPerSession": 7633.98,
-      "quotaUsd": 60,
-      "multiplier": 1,
-      "walletMultiplier": 6,
-      "sessionsPerMonth": 13,
-      "inputPerM": 0.95,
-      "outputPerM": 4,
-      "cacheReadPerM": 0.19,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.1722,
-        "cacheRead": 0.7343,
-        "cacheWrite": 0,
-        "output": 0.0935
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "Kimi K3.1 Pro",
       "provider": "opencode-go",
       "modelId": "kimi-k3.1-pro",
@@ -995,9 +995,9 @@
       "peakHours": null
     },
     {
-      "model": "Step 5 Preview",
+      "model": "Step 5",
       "provider": "opencode-go",
-      "modelId": "step-5-preview",
+      "modelId": "step-5",
       "score": null,
       "priceUsdPerSession": 2.889579,
       "mpPerSession": 19263.86,
@@ -1151,52 +1151,6 @@
       "benchmarkIssue": null,
       "benchmarkFallback": false,
       "peakHours": null
-    },
-    {
-      "model": "Hy4 flash Free",
-      "provider": "opencode-go",
-      "modelId": "hy4-flash-free",
-      "score": null,
-      "priceUsdPerSession": 0,
-      "mpPerSession": null,
-      "quotaUsd": 0,
-      "multiplier": null,
-      "walletMultiplier": null,
-      "sessionsPerMonth": null,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0,
-      "costSplit": null,
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "HungerG Free",
-      "provider": "opencode-go",
-      "modelId": "hungerg-free",
-      "score": null,
-      "priceUsdPerSession": 0,
-      "mpPerSession": null,
-      "quotaUsd": 0,
-      "multiplier": null,
-      "walletMultiplier": null,
-      "sessionsPerMonth": null,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0,
-      "costSplit": null,
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
     }
   ],
   "ranked": [
@@ -1274,8 +1228,45 @@
     }
   ],
   "changes": {
-    "vs": "2026-11-29",
+    "vs": "2026-11-30",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "Hy4 flash",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "Step 5",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "HungerG Free",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Hy4 flash Free",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Kimi K2.7 Code",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Step 5 Preview",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }

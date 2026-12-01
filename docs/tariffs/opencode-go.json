@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-11-29T05:43:29.178Z",
+  "generatedAt": "2026-12-01T01:06:51.369Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -299,17 +299,6 @@
       "peakHours": null
     },
     {
-      "model": "Kimi K2.7 Code",
-      "provider": "opencode-go",
-      "modelId": "kimi-k2.7-code",
-      "inputPerM": 0.95,
-      "outputPerM": 4,
-      "cacheReadPerM": 0.19,
-      "cacheWritePerM": 0,
-      "quotaUsd": 60,
-      "peakHours": null
-    },
-    {
       "model": "Kimi K3",
       "provider": "opencode-go",
       "modelId": "kimi-k3",
@@ -373,17 +362,6 @@
       "cacheReadPerM": 0.015,
       "cacheWritePerM": 0,
       "quotaUsd": 20,
-      "peakHours": null
-    },
-    {
-      "model": "Step 5 Preview",
-      "provider": "opencode-go",
-      "modelId": "step-5-preview",
-      "inputPerM": 1,
-      "outputPerM": 2.7,
-      "cacheReadPerM": 0.1,
-      "cacheWritePerM": 0,
-      "quotaUsd": 15,
       "peakHours": null
     },
     {
@@ -486,17 +464,6 @@
       "peakHours": null
     },
     {
-      "model": "Hy4 flash Free",
-      "provider": "opencode-go",
-      "modelId": "hy4-flash-free",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0,
-      "quotaUsd": 0,
-      "peakHours": null
-    },
-    {
       "model": "Qwen4 Max",
       "provider": "opencode-go",
       "modelId": "qwen4-max",
@@ -519,14 +486,25 @@
       "peakHours": null
     },
     {
-      "model": "HungerG Free",
+      "model": "Step 5",
       "provider": "opencode-go",
-      "modelId": "hungerg-free",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
+      "modelId": "step-5",
+      "inputPerM": 1,
+      "outputPerM": 2.7,
+      "cacheReadPerM": 0.1,
       "cacheWritePerM": 0,
-      "quotaUsd": 0,
+      "quotaUsd": 15,
+      "peakHours": null
+    },
+    {
+      "model": "Hy4 flash",
+      "provider": "opencode-go",
+      "modelId": "hy4-flash",
+      "inputPerM": 0.07,
+      "outputPerM": 0.281,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": 0,
+      "quotaUsd": 100,
       "peakHours": null
     }
   ]
