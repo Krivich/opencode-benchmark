@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-01T01:06:51.369Z",
+  "generatedAt": "2026-12-02T01:16:28.789Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -365,17 +365,6 @@
       "peakHours": null
     },
     {
-      "model": "Beam Free",
-      "provider": "opencode-go",
-      "modelId": "beam-free",
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0,
-      "quotaUsd": 0,
-      "peakHours": null
-    },
-    {
       "model": "Qwen3.8 Max",
       "provider": "opencode-go",
       "modelId": "qwen3.8-max",
@@ -505,6 +494,17 @@
       "cacheReadPerM": 0.003,
       "cacheWritePerM": 0,
       "quotaUsd": 100,
+      "peakHours": null
+    },
+    {
+      "model": "Beam Contributor",
+      "provider": "opencode-go",
+      "modelId": "beam-contributor",
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "cacheReadPerM": 0,
+      "cacheWritePerM": 0,
+      "quotaUsd": 0,
       "peakHours": null
     }
   ]

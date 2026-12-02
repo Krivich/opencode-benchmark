@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-01T01:06:51.369Z",
+  "generatedAt": "2026-12-02T01:16:28.789Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1107,9 +1107,9 @@
       "peakHours": null
     },
     {
-      "model": "Beam Free",
+      "model": "Iceman Contributor Free",
       "provider": "opencode-go",
-      "modelId": "beam-free",
+      "modelId": "iceman-contributor-free",
       "score": null,
       "priceUsdPerSession": 0,
       "mpPerSession": null,
@@ -1130,9 +1130,9 @@
       "peakHours": null
     },
     {
-      "model": "Iceman Contributor Free",
+      "model": "Beam Contributor",
       "provider": "opencode-go",
-      "modelId": "iceman-contributor-free",
+      "modelId": "beam-contributor",
       "score": null,
       "priceUsdPerSession": 0,
       "mpPerSession": null,
@@ -1228,42 +1228,18 @@
     }
   ],
   "changes": {
-    "vs": "2026-11-30",
+    "vs": "2026-12-01",
     "benchmarkIssueChanged": false,
     "items": [
       {
         "kind": "added",
-        "model": "Hy4 flash",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "added",
-        "model": "Step 5",
+        "model": "Beam Contributor",
         "from": null,
         "to": null
       },
       {
         "kind": "removed",
-        "model": "HungerG Free",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Hy4 flash Free",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Kimi K2.7 Code",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Step 5 Preview",
+        "model": "Beam Free",
         "from": null,
         "to": null
       }
