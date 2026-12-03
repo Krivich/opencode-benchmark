@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:16:28.789Z",
+  "updated": "2026-12-03T06:17:25.820Z",
   "snapshots": [
     {
       "date": "2026-09-08",
@@ -648,6 +648,14 @@
       "models": 37,
       "best": "GLM-5.3-Flash · 0.071",
       "changes": 2
+    },
+    {
+      "date": "2026-12-03",
+      "file": "history/2026-12-03.json",
+      "generatedAt": "2026-12-03T06:17:25.820Z",
+      "models": 37,
+      "best": "GLM-5.3-Flash · 0.071",
+      "changes": 1
     }
   ]
 }

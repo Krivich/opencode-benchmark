@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-02T01:16:28.789Z",
+  "generatedAt": "2026-12-03T06:17:25.820Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1028,11 +1028,11 @@
       "modelId": "gemini-4-argon",
       "score": null,
       "priceUsdPerSession": 9.002398,
-      "mpPerSession": 30007.99,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 3,
+      "mpPerSession": 60015.98,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 1,
       "inputPerM": 4,
       "outputPerM": 20,
       "cacheReadPerM": 0.2,
@@ -1228,20 +1228,14 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-01",
+    "vs": "2026-12-02",
     "benchmarkIssueChanged": false,
     "items": [
       {
-        "kind": "added",
-        "model": "Beam Contributor",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Beam Free",
-        "from": null,
-        "to": null
+        "kind": "quota",
+        "model": "Gemini 4 Argon",
+        "from": 30,
+        "to": 15
       }
     ]
   }
