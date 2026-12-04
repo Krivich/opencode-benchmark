@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-03T06:17:25.820Z",
+  "generatedAt": "2026-12-04T07:31:18.428Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -311,6 +311,34 @@
       "peakHours": null
     },
     {
+      "model": "GLM-5.4",
+      "provider": "opencode-go",
+      "modelId": "glm-5.4",
+      "score": 89,
+      "priceUsdPerSession": 6.23604,
+      "mpPerSession": 41573.6,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 2,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "cacheReadPerM": 0.26,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.1864,
+        "cacheRead": 0.7381,
+        "cacheWrite": 0,
+        "output": 0.0755
+      },
+      "matchedBenchmarkName": "GPT-5.4 ☁️ ⏳",
+      "similarity": 0.714,
+      "tier": "AMBIG",
+      "benchmarkIssue": "september-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "Qwen3.7 Plus (≤ 256K tokens)",
       "provider": "opencode-go",
       "modelId": "qwen3.7-plus",
@@ -597,6 +625,34 @@
       },
       "matchedBenchmarkName": "MiniMax M3 ⚠️ ⏳",
       "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "september-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "MiniMax M4",
+      "provider": "opencode-go",
+      "modelId": "minimax-m4",
+      "score": 76,
+      "priceUsdPerSession": 1.881188,
+      "mpPerSession": 12541.26,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 7,
+      "inputPerM": 0.8,
+      "outputPerM": 3.1,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.3531,
+        "cacheRead": 0.4705,
+        "cacheWrite": 0,
+        "output": 0.1764
+      },
+      "matchedBenchmarkName": "MiniMax M3 ⚠️ ⏳",
+      "similarity": 0.9,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
       "benchmarkFallback": false,
@@ -1209,6 +1265,12 @@
       "scorePerMp": 0.011
     },
     {
+      "model": "MiniMax M4",
+      "score": 76,
+      "mpPerSession": 12541.3,
+      "scorePerMp": 0.006
+    },
+    {
       "model": "DeepSeek V4 Pro (Peak)",
       "score": 88,
       "mpPerSession": 15325.5,
@@ -1228,14 +1290,20 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-02",
+    "vs": "2026-12-03",
     "benchmarkIssueChanged": false,
     "items": [
       {
-        "kind": "quota",
-        "model": "Gemini 4 Argon",
-        "from": 30,
-        "to": 15
+        "kind": "added",
+        "model": "GLM-5.4",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "MiniMax M4",
+        "from": null,
+        "to": null
       }
     ]
   }
