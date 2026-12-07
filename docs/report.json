@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-06T05:54:27.324Z",
+  "generatedAt": "2026-12-07T06:44:16.598Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -995,34 +995,6 @@
       "peakHours": null
     },
     {
-      "model": "Hy4 preview",
-      "provider": "opencode-go",
-      "modelId": "hy4-preview",
-      "score": null,
-      "priceUsdPerSession": 1.703701,
-      "mpPerSession": 5679,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 17,
-      "inputPerM": 0.834,
-      "outputPerM": 2.501,
-      "cacheReadPerM": 0.042,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.4065,
-        "cacheRead": 0.4364,
-        "cacheWrite": 0,
-        "output": 0.1571
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "Kimi K3.1 Pro",
       "provider": "opencode-go",
       "modelId": "kimi-k3.1-pro",
@@ -1313,12 +1285,12 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-05",
+    "vs": "2026-12-06",
     "benchmarkIssueChanged": false,
     "items": [
       {
-        "kind": "added",
-        "model": "SubQ Savant 1.4 Free",
+        "kind": "removed",
+        "model": "Hy4 preview",
         "from": null,
         "to": null
       }
