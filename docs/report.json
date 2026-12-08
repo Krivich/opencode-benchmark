@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-07T06:44:16.598Z",
+  "generatedAt": "2026-12-08T01:18:31.018Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -547,34 +547,6 @@
       "peakHours": null
     },
     {
-      "model": "Hy3",
-      "provider": "opencode-go",
-      "modelId": "hy3",
-      "score": 79,
-      "priceUsdPerSession": 0.797907,
-      "mpPerSession": 1329.85,
-      "quotaUsd": 60,
-      "multiplier": 1,
-      "walletMultiplier": 6,
-      "sessionsPerMonth": 75,
-      "inputPerM": 0.14,
-      "outputPerM": 0.58,
-      "cacheReadPerM": 0.035,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.1457,
-        "cacheRead": 0.7765,
-        "cacheWrite": 0,
-        "output": 0.0778
-      },
-      "matchedBenchmarkName": "Tencent Hy3 ⚠️ ⏳",
-      "similarity": 0.273,
-      "tier": "OK",
-      "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "MiniMax-M3 (≤ 512K tokens)",
       "provider": "opencode-go",
       "modelId": "minimax-m3",
@@ -995,6 +967,34 @@
       "peakHours": null
     },
     {
+      "model": "Step 5",
+      "provider": "opencode-go",
+      "modelId": "step-5",
+      "score": null,
+      "priceUsdPerSession": 2.889579,
+      "mpPerSession": 4815.97,
+      "quotaUsd": 60,
+      "multiplier": 1,
+      "walletMultiplier": 6,
+      "sessionsPerMonth": 20,
+      "inputPerM": 1,
+      "outputPerM": 2.7,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.2874,
+        "cacheRead": 0.6126,
+        "cacheWrite": 0,
+        "output": 0.1
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "Kimi K3.1 Pro",
       "provider": "opencode-go",
       "modelId": "kimi-k3.1-pro",
@@ -1014,34 +1014,6 @@
         "cacheRead": 0.5609,
         "cacheWrite": 0.0064,
         "output": 0.1696
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "Step 5",
-      "provider": "opencode-go",
-      "modelId": "step-5",
-      "score": null,
-      "priceUsdPerSession": 2.889579,
-      "mpPerSession": 19263.86,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 5,
-      "inputPerM": 1,
-      "outputPerM": 2.7,
-      "cacheReadPerM": 0.1,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.2874,
-        "cacheRead": 0.6126,
-        "cacheWrite": 0,
-        "output": 0.1
       },
       "matchedBenchmarkName": null,
       "similarity": 0,
@@ -1212,12 +1184,6 @@
       "scorePerMp": 0.071
     },
     {
-      "model": "Hy3",
-      "score": 79,
-      "mpPerSession": 1329.8,
-      "scorePerMp": 0.059
-    },
-    {
       "model": "Qwen3.7 Plus (≤ 256K tokens)",
       "score": 88,
       "mpPerSession": 2035.9,
@@ -1285,12 +1251,18 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-06",
+    "vs": "2026-12-07",
     "benchmarkIssueChanged": false,
     "items": [
       {
+        "kind": "quota",
+        "model": "Step 5",
+        "from": 15,
+        "to": 60
+      },
+      {
         "kind": "removed",
-        "model": "Hy4 preview",
+        "model": "Hy3",
         "from": null,
         "to": null
       }

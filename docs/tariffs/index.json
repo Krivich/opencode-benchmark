@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T06:44:16.598Z",
+  "updated": "2026-12-08T01:18:31.018Z",
   "tariffs": [
     {
       "provider": "opencode-go",
       "title": "OpenCode Go tariff prices and quotas",
       "file": "tariffs/opencode-go.json",
       "url": "https://opencode.ai/docs/console/go/",
-      "rows": 39
+      "rows": 38
     }
   ]
 }
