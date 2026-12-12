@@ -47,7 +47,7 @@ idempotent re-run (second run must log `0 writes`, all `[skip]`).
 
 ## Pipeline (OB-PIPE)
 
-- ✅ **OB-PIPE-01**: `sanityCheck` before any write (≥10 Go tariffs, ≥50 rows in the newest benchmark issue); on failure it aborts with `FATAL:` and touches no files.
+- ✅ **OB-PIPE-01**: `sanityCheck` before any write (≥10 Go tariffs, ≥20 rows in the newest benchmark issue — the issue lists one row per measured model, so the count follows the vendors, not a fixed table size); on failure it aborts with `FATAL:` and touches no files.
 - ✅ **OB-PIPE-02**: The effective pool keeps the NEWEST measurement per model name (newer issues override older ones).
 - ✅ **OB-PIPE-03**: A tariff matched only from an older issue is flagged `benchmarkFallback` and shows a "from Month YYYY" note.
 - ✅ **OB-PIPE-04**: Session cost is `turns × perTurn` over a named **measured** profile (default `agentic`: 147 turns; per turn 5,649 input + 120,424 cache-read + 137 cache-write + 728 output). Handles all four token classes (incl. `cache_write`); `mp = price / quota × 100 000`; `sessionsPerMonth = quota / price`. Method/sample live in `docs/profiles/measured.json`.
@@ -106,9 +106,10 @@ idempotent re-run (second run must log `0 writes`, all `[skip]`).
 
 ## Benchmark parser (OB-BENCH)
 
-- ✅ **OB-BENCH-01**: Discover every monthly issue from the index page by URL pattern (no hardcoded month).
-- ✅ **OB-BENCH-02**: Parse the benchmark table (Model / … / final / Cost / Speed).
+- ✅ **OB-BENCH-01**: Discover every monthly issue from the index page — relative hrefs are resolved against the index URL and the month may be spelled in any of the site's languages/abbreviations (`oktober-2026`, `july-2026`, `benchmarks-llm-august-24`, `llm-benchmarks-feb-2025`); every spelling maps to one canonical English slug, so the cache file names and the ranking do not move when the site relabels a URL. No month is hardcoded.
+- ✅ **OB-BENCH-02**: Parse the benchmark table by its header, never by column position: the score is the `data-type="final"` column (or the label `Overall`/`final`/`Ergebnis`/`Score`/`total`, else the last `data-type="score"` column), cost and answer-time are found by their labels, and the model is the first column. Issues without cost/time columns still contribute their scores.
 - ✅ **OB-BENCH-03**: `npm run bench:fetch` refreshes only `docs/benchmarks/timetoact/` (flags `--dir`, `--all`).
+- ✅ **OB-BENCH-04**: The table is read out of the page as it is actually served: the benchmark site ships it as a JS string literal inside a Next.js RSC payload, so tags arrive escaped (`\u003ctable…`) and the escaping is undone before extraction; plain markup from an older/newer layout is still read as-is. The run fails loudly when the index page links **no** issue — the curated legacy archives alone must never pass for a working index.
 
 ## CI (OB-CI)
 
