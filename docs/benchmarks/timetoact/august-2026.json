@@ -8,7 +8,7 @@
     "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
   },
   "issue": "august-2026",
-  "generatedAt": "2026-09-11T09:02:36.924Z",
+  "generatedAt": "2026-12-12T21:27:24.615Z",
   "rows": [
     {
       "model": "1. GPT o1 pro (manual) ☁️",
@@ -197,7 +197,7 @@
       "speed": 0.62
     },
     {
-      "model": "32. Google Gemini 1.5 Pro v2  ☁️ ⏳",
+      "model": "32. Google Gemini 1.5 Pro v2 ☁️ ⏳",
       "score": 88,
       "costEuro": 1,
       "speed": 1.18
@@ -533,7 +533,7 @@
       "speed": 0.9
     },
     {
-      "model": "88. Google Gemini 1.5 Flash v2  ☁️ ⏳",
+      "model": "88. Google Gemini 1.5 Flash v2 ☁️ ⏳",
       "score": 75,
       "costEuro": 0.06,
       "speed": 2.01

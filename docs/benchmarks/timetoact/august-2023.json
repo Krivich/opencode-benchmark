@@ -1,0 +1,146 @@
+{
+  "series": "timetoact",
+  "source": {
+    "title": "TIMETOACT GROUP — LLM Benchmark",
+    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/august-2023",
+    "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
+    "publisher": "TIMETOACT GROUP",
+    "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
+  },
+  "issue": "august-2023",
+  "generatedAt": "2026-12-12T21:26:30.077Z",
+  "rows": [
+    {
+      "model": "1. OpenAI GPT4 v2-0613 💰",
+      "score": 82,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "2. OpenAI GPT4 v1-0314 💰",
+      "score": 80,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "3. Claude v1 💰",
+      "score": 69,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "4. OpenAI GPT3.5 v2-0613 💰",
+      "score": 69,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "6. Llama2 13B Nous Hermes q5_K_M ✅",
+      "score": 58,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "7. Claude v2 💰",
+      "score": 56,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "8. Claude v1 instant 💰",
+      "score": 52,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "9. Vicuna v1.1 13B q4_1",
+      "score": 51,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "10. Vicuna v1.1 13B q8_0",
+      "score": 45,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "11. Vicuna v1.3 13B q5_1",
+      "score": 44,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "12. Vicuna v1.1 13B q5_1",
+      "score": 42,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "13. Puffin v1.3 13B q5_K_M ✅",
+      "score": 35,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "14. Wizard Vicuna 13B Unlocked q5_K_M",
+      "score": 34,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "15. Llama2 13B Guanaco q5_1 ✅",
+      "score": 30,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "16. Llama 7B q8_0",
+      "score": 26,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "17. Llama 13B q5_1",
+      "score": 25,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "18. Llama2 7B chat ✅",
+      "score": 24,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "19. Llama2 7B chat Unlocked q8_0 ✅",
+      "score": 23,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "20. Llama2 13B chat q8_0 ✅",
+      "score": 22,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "21. Open Llama 7B instruct q8_0",
+      "score": 21,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "22. Llama 13B q2_K",
+      "score": 19,
+      "costEuro": null,
+      "speed": null
+    },
+    {
+      "model": "23. Llama2 7B ✅",
+      "score": 3,
+      "costEuro": null,
+      "speed": null
+    }
+  ]
+}

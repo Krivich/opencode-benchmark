@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.">
 <meta name="twitter:image" content="https://krivich.github.io/opencode-benchmark/og-image.png">
 <link rel="sitemap" type="application/xml" href="https://krivich.github.io/opencode-benchmark/sitemap.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-08T01:18:31.018Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-08T01:18:31.018Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-12T21:26:35.663Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-12T21:26:35.663Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -193,14 +193,14 @@
       <h1><span class="brand">OpenCode Go</span> pricing: which model gives the most per dollar?</h1>
       <p class="tagline">Tariffs hide the real price behind quota multipliers and context splits. Here's what one
         average task actually costs — a full session (~147 turns), not a single request — and how smart each model is.</p>
-      <p class="answer"><b>Short answer:</b> among the 12 measured tariffs,
-        GLM-5.3-Flash gives the most score per slice of the plan —
-        84 points for $0.71 a task,
-        1.2% of the $10/mo plan.
+      <p class="answer"><b>Short answer:</b> among the 15 measured tariffs,
+        DeepSeek V4.1 Flash 1017 (Off-Peak) gives the most score per slice of the plan —
+        67 points for $0.24 a task,
+        0.2% of the $10/mo plan.
         The cheapest tasks (from $0.14) are unmeasured, so they stay unranked.
         <span class="cover" title="Benchmark coverage decides what the ranking can claim: ✓ = the issue measured this exact model and only those rows are ranked; ⚠ = only a similar name was measured (a different build — see the Match column); — = never measured (unknown, not bad).">Coverage:
-        12 of 38 measured ✓ · 6 lookalike ⚠ ·
-        20 never measured — · one task spans $0.14–$22.31
+        15 of 39 measured ✓ · 1 lookalike ⚠ ·
+        23 never measured — · one task spans $0.14–$22.31
         (160×)</span></p>
       <p class="intro">OpenCode Go is a $10/month plan whose real price per task depends on the tariff,
         not on the model's fame — picking one means solving a billing puzzle, not an AI one.
@@ -208,16 +208,16 @@
         <b>input / cache-read / cache-write / output</b>, and a tariff named “Flash” can cost four times what its “Max”
         sibling does — with nothing explaining how that relates to how <em>smart</em> the model actually is.
         Good luck comparing anything by eyeballing a price list. This page pairs each tariff with an
-        independent benchmark <a href="https://www.timetoact-group.at/en/insights/llm-benchmarks/september-2026" rel="noopener">score</a> — only where the benchmark
+        independent benchmark <a href="https://www.timetoact-group.at/en/insights/llm-benchmarks/november-2026" rel="noopener">score</a> — only where the benchmark
         actually measured that model, and it marks the rest instead of guessing — and works out the honest
         number: what one average task costs in dollars, how many <b>millipercents of your monthly plan</b>
         it eats, and how much intelligence you get per unit. No marketing, no “premium” labels — just price
         against measured capability.</p>
       <div class="meta">
         <p class="sub">Session cost (one average task) and the share of the monthly quota it consumes.
-          Updated: <time datetime="2026-12-08T01:18:31.018Z">12/8/2026, 1:18:31 AM</time></p>
+          Updated: <time datetime="2026-12-12T21:26:35.663Z">12/13/2026, 12:26:35 AM</time></p>
         <p class="sub fresh" id="fresh"
-          data-changed="2026-12-08T01:18:31.018Z"
+          data-changed="2026-12-12T21:26:35.663Z"
           data-every="6"
           data-anchor="0"
           title="The page is rebuilt on a schedule. 'Checked' is when the updater last ran (even with no data changes); 'numbers changed' is when the values actually moved; 'next check' is the next scheduled run. A stale 'checked' means the updater is not running.">
@@ -307,7 +307,7 @@
 <tr>
       <td class="num idx">4</td>
       <td class="model">DeepSeek V4.1 Flash 1017 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-      <td class="num">90</td>
+      <td class="num">67</td>
       <td class="num"><span title="of one session&#39;s bill: 52% fresh input, 22% cache-read, 0% cache-write, 27% output">$0.242</span></td>
       <td class="num"><strong>242</strong></td>
       <td class="num">$100</td>
@@ -316,7 +316,7 @@
       <td class="num">$0.15</td>
       <td class="num">$0.003</td>
       <td class="num">$0.6</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> DeepSeek V4 Flash 0731 (reasoning high) <span class="ic" title="License not determined">⚠️</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash 1017 <span class="ic" title="Open source, unrestricted local use">✅</span></td>
     </tr>
 <tr>
       <td class="num idx">5</td>
@@ -335,7 +335,7 @@
 <tr>
       <td class="num idx">6</td>
       <td class="model">DeepSeek V4.1 Flash 1017 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-      <td class="num">90</td>
+      <td class="num">67</td>
       <td class="num"><span title="of one session&#39;s bill: 52% fresh input, 22% cache-read, 0% cache-write, 27% output">$0.484</span></td>
       <td class="num"><strong>484</strong></td>
       <td class="num">$100</td>
@@ -344,7 +344,7 @@
       <td class="num">$0.3</td>
       <td class="num">$0.006</td>
       <td class="num">$1.2</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> DeepSeek V4 Flash 0731 (reasoning high) <span class="ic" title="License not determined">⚠️</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash 1017 <span class="ic" title="Open source, unrestricted local use">✅</span></td>
     </tr>
 <tr>
       <td class="num idx">7</td>
@@ -372,12 +372,12 @@
       <td class="num">$0.15</td>
       <td class="num">$0.03</td>
       <td class="num">$0.5</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GLM 5.3 Flash (reasoning high) <span class="ic" title="Open source, unrestricted local use">✅</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GLM 5.3 Flash (reasoning high) <span class="ic" title="Open source, unrestricted local use">✅</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">9</td>
       <td class="model">Qwen3.8 Flash</td>
-      <td class="num">—</td>
+      <td class="num">76</td>
       <td class="num"><span title="of one session&#39;s bill: 27% fresh input, 61% cache-read, 1% cache-write, 11% output">$0.462</span></td>
       <td class="num"><strong>1540</strong></td>
       <td class="num">$30</td>
@@ -386,7 +386,7 @@
       <td class="num">$0.15</td>
       <td class="num">$0.016</td>
       <td class="num">$0.47</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.8 Flash <span class="ic" title="Open source, unrestricted local use">✅</span></td>
     </tr>
 <tr>
       <td class="num idx">10</td>
@@ -400,12 +400,12 @@
       <td class="num">$0.4</td>
       <td class="num">$0.04</td>
       <td class="num">$1.6</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.7 Plus <span class="ic" title="License not determined">⚠️</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.7 Plus <span class="ic" title="License not determined">⚠️</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">11</td>
-      <td class="model">Claude Haiku 5.5 (≤ 100K tokens)</td>
-      <td class="num">90</td>
+      <td class="model">GPT-6 Luna (≤ 272K tokens)</td>
+      <td class="num">78</td>
       <td class="num"><span title="of one session&#39;s bill: 26% fresh input, 56% cache-read, 1% cache-write, 17% output">$0.316</span></td>
       <td class="num"><strong>2107</strong></td>
       <td class="num">$15</td>
@@ -414,12 +414,12 @@
       <td class="num">$0.1</td>
       <td class="num">$0.01</td>
       <td class="num">$0.5</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> Claude Fable 5 (reasoning max) <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-6 Luna</td>
     </tr>
 <tr>
       <td class="num idx">12</td>
-      <td class="model">GPT-6 Luna (≤ 272K tokens)</td>
-      <td class="num">—</td>
+      <td class="model">Claude Haiku 5.5 (≤ 100K tokens)</td>
+      <td class="num">67</td>
       <td class="num"><span title="of one session&#39;s bill: 26% fresh input, 56% cache-read, 1% cache-write, 17% output">$0.316</span></td>
       <td class="num"><strong>2107</strong></td>
       <td class="num">$15</td>
@@ -428,7 +428,7 @@
       <td class="num">$0.1</td>
       <td class="num">$0.01</td>
       <td class="num">$0.5</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Claude Haiku 5.5</td>
     </tr>
 <tr>
       <td class="num idx">13</td>
@@ -456,7 +456,7 @@
       <td class="num">$0.3</td>
       <td class="num">$0.06</td>
       <td class="num">$1.2</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">15</td>
@@ -503,7 +503,7 @@
 <tr>
       <td class="num idx">18</td>
       <td class="model">GPT-6 Luna (&gt; 272K tokens)</td>
-      <td class="num">—</td>
+      <td class="num">78</td>
       <td class="num"><span title="of one session&#39;s bill: 27% fresh input, 58% cache-read, 1% cache-write, 13% output">$0.605</span></td>
       <td class="num"><strong>4036</strong></td>
       <td class="num">$15</td>
@@ -512,7 +512,7 @@
       <td class="num">$0.2</td>
       <td class="num">$0.02</td>
       <td class="num">$0.75</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-6 Luna</td>
     </tr>
 <tr>
       <td class="num idx">19</td>
@@ -526,7 +526,7 @@
       <td class="num">$0.2</td>
       <td class="num">$0.02</td>
       <td class="num">$1.2</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-5.6 Luna <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-5.6 Luna <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">20</td>
@@ -540,7 +540,7 @@
       <td class="num">$0.6</td>
       <td class="num">$0.12</td>
       <td class="num">$2.4</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">21</td>
@@ -568,7 +568,7 @@
       <td class="num">$1.2</td>
       <td class="num">$0.12</td>
       <td class="num">$4.8</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.7 Plus <span class="ic" title="License not determined">⚠️</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.7 Plus <span class="ic" title="License not determined">⚠️</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">23</td>
@@ -582,7 +582,7 @@
       <td class="num">$0.66</td>
       <td class="num">$0.022</td>
       <td class="num">$1.98</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4 Pro <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4 Pro <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">24</td>
@@ -596,7 +596,7 @@
       <td class="num">$0.4</td>
       <td class="num">$0.04</td>
       <td class="num">$1.8</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-5.6 Luna <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> GPT-5.6 Luna <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">25</td>
@@ -615,7 +615,7 @@
 <tr>
       <td class="num idx">26</td>
       <td class="model">Claude Haiku 5.5 (&gt; 100K tokens)</td>
-      <td class="num">90</td>
+      <td class="num">67</td>
       <td class="num"><span title="of one session&#39;s bill: 26% fresh input, 56% cache-read, 1% cache-write, 17% output">$1.580</span></td>
       <td class="num"><strong>10536</strong></td>
       <td class="num">$15</td>
@@ -624,7 +624,7 @@
       <td class="num">$0.5</td>
       <td class="num">$0.05</td>
       <td class="num">$2.5</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> Claude Fable 5 (reasoning max) <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Claude Haiku 5.5</td>
     </tr>
 <tr>
       <td class="num idx">27</td>
@@ -638,7 +638,7 @@
       <td class="num">$0.8</td>
       <td class="num">$0.05</td>
       <td class="num">$3.1</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> MiniMax M3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">28</td>
@@ -652,12 +652,12 @@
       <td class="num">$1.32</td>
       <td class="num">$0.044</td>
       <td class="num">$3.96</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4 Pro <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4 Pro <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">29</td>
       <td class="model">Qwen4 Max</td>
-      <td class="num">95</td>
+      <td class="num">96</td>
       <td class="num"><span title="of one session&#39;s bill: 40% fresh input, 43% cache-read, 1% cache-write, 16% output">$3.093</span></td>
       <td class="num"><strong>20617</strong></td>
       <td class="num">$15</td>
@@ -666,7 +666,7 @@
       <td class="num">$1.5</td>
       <td class="num">$0.075</td>
       <td class="num">$4.5</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> Qwen3.7 Max <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen4 Max</td>
     </tr>
 <tr>
       <td class="num idx">30</td>
@@ -680,7 +680,7 @@
       <td class="num">$1.4</td>
       <td class="num">$0.26</td>
       <td class="num">$4.4</td>
-      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> GPT-5.4 <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ambig" title="Plausible, but the names differ — check by eye.">⚠</span> GPT-5.4 <span class="ic" title="Cloud, proprietary license">☁️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">31</td>
@@ -694,12 +694,12 @@
       <td class="num">$2</td>
       <td class="num">$0.25</td>
       <td class="num">$6</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.8 Max (reasoning medium) <span class="ic" title="License not determined">⚠️</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Qwen3.8 Max (reasoning medium) <span class="ic" title="License not determined">⚠️</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">32</td>
       <td class="model">Gemini 4 Argon</td>
-      <td class="num">—</td>
+      <td class="num">89</td>
       <td class="num"><span title="of one session&#39;s bill: 37% fresh input, 39% cache-read, 0% cache-write, 24% output">$9.002</span></td>
       <td class="num"><strong>60016</strong></td>
       <td class="num">$15</td>
@@ -708,7 +708,7 @@
       <td class="num">$4</td>
       <td class="num">$0.2</td>
       <td class="num">$20</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Gemini 4 Argon</td>
     </tr>
 <tr>
       <td class="num idx">33</td>
@@ -722,12 +722,12 @@
       <td class="num">$3</td>
       <td class="num">$0.3</td>
       <td class="num">$15</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Kimi K3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Kimi K3 <span class="ic" title="License not determined">⚠️</span> <span class="ic" title="Benchmark results still in progress (provisional)">⏳</span> <i class="old" title="Not measured in the newest issue — this score comes from September 2026.">from September 2026</i></td>
     </tr>
 <tr>
       <td class="num idx">34</td>
       <td class="model">Grok 4.7 (≤ 200K tokens)</td>
-      <td class="num">—</td>
+      <td class="num">91</td>
       <td class="num"><span title="of one session&#39;s bill: 15% fresh input, 79% cache-read, 0% cache-write, 6% output">$11.154</span></td>
       <td class="num"><strong>74360</strong></td>
       <td class="num">$15</td>
@@ -736,12 +736,12 @@
       <td class="num">$2</td>
       <td class="num">$0.5</td>
       <td class="num">$6</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Grok 4.7</td>
     </tr>
 <tr>
       <td class="num idx">35</td>
       <td class="model">Grok 4.7 (&gt; 200K tokens)</td>
-      <td class="num">—</td>
+      <td class="num">91</td>
       <td class="num"><span title="of one session&#39;s bill: 15% fresh input, 79% cache-read, 0% cache-write, 6% output">$22.308</span></td>
       <td class="num"><strong>148721</strong></td>
       <td class="num">$15</td>
@@ -750,7 +750,7 @@
       <td class="num">$4</td>
       <td class="num">$1</td>
       <td class="num">$12</td>
-      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> Grok 4.7</td>
     </tr>
 <tr>
       <td class="num idx">36</td>
@@ -794,6 +794,20 @@
       <td class="num">$0</td>
       <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
     </tr>
+<tr>
+      <td class="num idx">39</td>
+      <td class="model">Muse Ember 1.1 Free</td>
+      <td class="num">—</td>
+      <td class="num"><span title="">$0.000</span></td>
+      <td class="num"><strong>—</strong></td>
+      <td class="num">$0</td>
+      <td class="num">—</td>
+      <td class="num">—</td>
+      <td class="num">$0</td>
+      <td class="num">$0</td>
+      <td class="num">$0</td>
+      <td class="match"><span class="muted" title="Not found in benchmark">—</span></td>
+    </tr>
       </tbody>
     </table>
   </div>
@@ -805,87 +819,108 @@
       <tbody>
 <tr>
     <td class="num idx">1</td>
+    <td class="model">DeepSeek V4.1 Flash 1017 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+    <td class="num">67</td>
+    <td class="num">242</td>
+    <td class="num"><strong>0.278</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">2</td>
+    <td class="model">DeepSeek V4.1 Flash 1017 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+    <td class="num">67</td>
+    <td class="num">484</td>
+    <td class="num"><strong>0.139</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">3</td>
     <td class="model">GLM-5.3-Flash</td>
     <td class="num">84</td>
     <td class="num">1182</td>
     <td class="num"><strong>0.071</strong></td>
   </tr>
 <tr>
-    <td class="num idx">2</td>
+    <td class="num idx">4</td>
+    <td class="model">Qwen3.8 Flash</td>
+    <td class="num">76</td>
+    <td class="num">1540</td>
+    <td class="num"><strong>0.049</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">5</td>
     <td class="model">Qwen3.7 Plus (≤ 256K tokens)</td>
     <td class="num">88</td>
     <td class="num">2036</td>
     <td class="num"><strong>0.043</strong></td>
   </tr>
 <tr>
-    <td class="num idx">3</td>
+    <td class="num idx">6</td>
+    <td class="model">GPT-6 Luna (≤ 272K tokens)</td>
+    <td class="num">78</td>
+    <td class="num">2107</td>
+    <td class="num"><strong>0.037</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">7</td>
+    <td class="model">Claude Haiku 5.5 (≤ 100K tokens)</td>
+    <td class="num">67</td>
+    <td class="num">2107</td>
+    <td class="num"><strong>0.032</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">8</td>
     <td class="model">MiniMax-M3 (≤ 512K tokens)</td>
     <td class="num">76</td>
     <td class="num">2400</td>
     <td class="num"><strong>0.032</strong></td>
   </tr>
 <tr>
-    <td class="num idx">4</td>
+    <td class="num idx">9</td>
     <td class="model">GPT-5.6 Luna (≤ 272K tokens)</td>
     <td class="num">90</td>
     <td class="num">4357</td>
     <td class="num"><strong>0.021</strong></td>
   </tr>
 <tr>
-    <td class="num idx">5</td>
+    <td class="num idx">10</td>
+    <td class="model">GPT-6 Luna (&gt; 272K tokens)</td>
+    <td class="num">78</td>
+    <td class="num">4036</td>
+    <td class="num"><strong>0.019</strong></td>
+  </tr>
+<tr>
+    <td class="num idx">11</td>
     <td class="model">MiniMax-M3 (&gt; 512K tokens)</td>
     <td class="num">76</td>
     <td class="num">4799</td>
     <td class="num"><strong>0.016</strong></td>
   </tr>
 <tr>
-    <td class="num idx">6</td>
+    <td class="num idx">12</td>
     <td class="model">Qwen3.7 Plus (&gt; 256K tokens)</td>
     <td class="num">88</td>
     <td class="num">6108</td>
     <td class="num"><strong>0.014</strong></td>
   </tr>
 <tr>
-    <td class="num idx">7</td>
+    <td class="num idx">13</td>
     <td class="model">DeepSeek V4 Pro (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
     <td class="num">88</td>
     <td class="num">7663</td>
     <td class="num"><strong>0.011</strong></td>
   </tr>
 <tr>
-    <td class="num idx">8</td>
+    <td class="num idx">14</td>
     <td class="model">GPT-5.6 Luna (&gt; 272K tokens)</td>
     <td class="num">90</td>
     <td class="num">8286</td>
     <td class="num"><strong>0.011</strong></td>
   </tr>
 <tr>
-    <td class="num idx">9</td>
-    <td class="model">MiniMax M4</td>
-    <td class="num">76</td>
-    <td class="num">12541</td>
+    <td class="num idx">15</td>
+    <td class="model">Claude Haiku 5.5 (&gt; 100K tokens)</td>
+    <td class="num">67</td>
+    <td class="num">10536</td>
     <td class="num"><strong>0.006</strong></td>
-  </tr>
-<tr>
-    <td class="num idx">10</td>
-    <td class="model">DeepSeek V4 Pro (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-    <td class="num">88</td>
-    <td class="num">15326</td>
-    <td class="num"><strong>0.006</strong></td>
-  </tr>
-<tr>
-    <td class="num idx">11</td>
-    <td class="model">Qwen3.8 Max</td>
-    <td class="num">91</td>
-    <td class="num">45192</td>
-    <td class="num"><strong>0.002</strong></td>
-  </tr>
-<tr>
-    <td class="num idx">12</td>
-    <td class="model">Kimi K3</td>
-    <td class="num">88</td>
-    <td class="num">63117</td>
-    <td class="num"><strong>0.001</strong></td>
   </tr>
       </tbody>
     </table>
@@ -913,6 +948,12 @@
     <table>
       <thead><tr><th title="Link to that day’s full report JSON. History is sparse — a day with no data change adds no file, so a gap means unchanged, not lost.">Date</th><th class="num" title="Tariff rows that day — a jump means the price page grew new tariffs, which usually reshuffles every ranking below.">Models</th><th title="Top Score/mp of that day — the lead can change on a price edit alone, even with identical benchmark scores.">Best score/mp</th><th class="num" title="Change events versus the previous snapshot (added, removed, score, price, quota).">Δ changes</th></tr></thead>
       <tbody>
+<tr>
+        <td><a href="history/2026-12-12.json">2026-12-12</a></td>
+        <td class="num">39</td>
+        <td>DeepSeek V4.1 Flash 1017 (Off-Peak) · 0.278</td>
+        <td class="num">12</td>
+      </tr>
 <tr>
         <td><a href="history/2026-12-08.json">2026-12-08</a></td>
         <td class="num">38</td>
@@ -1087,12 +1128,6 @@
         <td>DeepSeek V4.1 Flash (Off-Peak) · 0.364</td>
         <td class="num">1</td>
       </tr>
-<tr>
-        <td><a href="history/2026-11-08.json">2026-11-08</a></td>
-        <td class="num">40</td>
-        <td>DeepSeek V4.1 Flash (Off-Peak) · 0.364</td>
-        <td class="num">0</td>
-      </tr>
       </tbody>
     </table>
   </div>
@@ -1100,15 +1135,38 @@
 
   <div class="chgcard">
   <h2>What changed <span class="tt" title="Diff against the previous daily snapshot (docs/history/).">ⓘ</span></h2>
-  
+  <p class="chg-issue">New monthly benchmark issue detected — scores below come from a fresh issue.</p>
   <ul class="chgs">
-      <li class="chg neu"><b>quota:</b> Step 5 $15 → $60</li>
-      <li class="chg neu"><b>− removed:</b> Hy3</li>
+      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (&gt; 100K tokens) 90 → 66.9 ▼</li>
+      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (≤ 100K tokens) 90 → 66.9 ▼</li>
+      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Off-Peak) 90 → 67.3 ▼</li>
+      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Peak) 90 → 67.3 ▼</li>
+      <li class="chg good"><b>score:</b> Gemini 4 Argon — → 89.3 ▲</li>
+      <li class="chg good"><b>score:</b> GPT-6 Luna (&gt; 272K tokens) — → 77.7 ▲</li>
+      <li class="chg good"><b>score:</b> GPT-6 Luna (≤ 272K tokens) — → 77.7 ▲</li>
+      <li class="chg good"><b>score:</b> Grok 4.7 (&gt; 200K tokens) — → 91.2 ▲</li>
+      <li class="chg good"><b>score:</b> Grok 4.7 (≤ 200K tokens) — → 91.2 ▲</li>
+      <li class="chg good"><b>score:</b> Qwen3.8 Flash — → 75.6 ▲</li>
+      <li class="chg good"><b>score:</b> Qwen4 Max 95 → 96.1 ▲</li>
+      <li class="chg neu"><b>+ new tariff:</b> Muse Ember 1.1 Free</li>
   </ul>
 </div>
   <div class="chgcard">
   <h2>Recent changes <span class="tt" title="The last days on which something actually changed. Unchanged days are not snapshotted, so a critical event stays listed here until newer changes push it out.">ⓘ</span></h2>
   <ul class="chgs">
+<li class="chg-date">2026-12-12 <span class="sub">vs 2026-12-08</span></li>
+      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (&gt; 100K tokens) 90 → 66.9 ▼</li>
+      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (≤ 100K tokens) 90 → 66.9 ▼</li>
+      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Off-Peak) 90 → 67.3 ▼</li>
+      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Peak) 90 → 67.3 ▼</li>
+      <li class="chg good"><b>score:</b> Gemini 4 Argon — → 89.3 ▲</li>
+      <li class="chg good"><b>score:</b> GPT-6 Luna (&gt; 272K tokens) — → 77.7 ▲</li>
+      <li class="chg good"><b>score:</b> GPT-6 Luna (≤ 272K tokens) — → 77.7 ▲</li>
+      <li class="chg good"><b>score:</b> Grok 4.7 (&gt; 200K tokens) — → 91.2 ▲</li>
+      <li class="chg good"><b>score:</b> Grok 4.7 (≤ 200K tokens) — → 91.2 ▲</li>
+      <li class="chg good"><b>score:</b> Qwen3.8 Flash — → 75.6 ▲</li>
+      <li class="chg good"><b>score:</b> Qwen4 Max 95 → 96.1 ▲</li>
+      <li class="chg neu"><b>+ new tariff:</b> Muse Ember 1.1 Free</li>
 <li class="chg-date">2026-12-08 <span class="sub">vs 2026-12-07</span></li>
       <li class="chg neu"><b>quota:</b> Step 5 $15 → $60</li>
       <li class="chg neu"><b>− removed:</b> Hy3</li>
@@ -1119,15 +1177,13 @@
 <li class="chg-date">2026-12-04 <span class="sub">vs 2026-12-03</span></li>
       <li class="chg neu"><b>+ new tariff:</b> GLM-5.4</li>
       <li class="chg neu"><b>+ new tariff:</b> MiniMax M4</li>
-<li class="chg-date">2026-12-03 <span class="sub">vs 2026-12-02</span></li>
-      <li class="chg neu"><b>quota:</b> Gemini 4 Argon $30 → $15</li>
   </ul>
 </div>
 
   <footer>
     <h3>Data sources</h3>
     <p>OpenCode Go model prices and quotas: <a href="https://opencode.ai/docs/en/go" rel="noopener">opencode.ai/docs/en/go</a> — normalized copy: <a href="tariffs/opencode-go.json" rel="noopener">tariffs/opencode-go.json</a> (<a href="tariffs/index.json" rel="noopener">manifest</a>).</p>
-    <p>Model benchmark scores: <a href="https://www.timetoact-group.at/en/insights/llm-benchmarks/september-2026" rel="noopener">TIMETOACT GROUP — LLM Benchmark, September 2026</a>. Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners. Full issue history (raw): <a href="benchmarks/timetoact/index.json" rel="noopener">benchmarks/timetoact/</a>.</p>
+    <p>Model benchmark scores: <a href="https://www.timetoact-group.at/en/insights/llm-benchmarks/november-2026" rel="noopener">TIMETOACT GROUP — LLM Benchmark, November 2026</a>. Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners. Full issue history (raw): <a href="benchmarks/timetoact/index.json" rel="noopener">benchmarks/timetoact/</a>.</p>
     <p>Machine-readable data: <a href="report.json" rel="noopener">report.json</a> — the full report as JSON (schema: <a href="report.schema.json" rel="noopener">report.schema.json</a>), regenerated by the same run. All datasets on this site are public and may be reused with attribution.</p>
 
     <h3>Disclaimer</h3>

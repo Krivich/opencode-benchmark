@@ -1,0 +1,128 @@
+{
+  "series": "timetoact",
+  "source": {
+    "title": "TIMETOACT GROUP — LLM Benchmark",
+    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/oktober-2023",
+    "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
+    "publisher": "TIMETOACT GROUP",
+    "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
+  },
+  "issue": "october-2023",
+  "generatedAt": "2026-12-12T21:24:35.449Z",
+  "rows": [
+    {
+      "model": "1. GPT-4 v1-0314 ☁️",
+      "score": 76,
+      "costEuro": 7.18,
+      "speed": 0.71
+    },
+    {
+      "model": "2. GPT-4 v2-0613 ☁️",
+      "score": 75,
+      "costEuro": 7.18,
+      "speed": 0.75
+    },
+    {
+      "model": "3. GPT-3.5 v2-0613 ☁️",
+      "score": 70,
+      "costEuro": 0.35,
+      "speed": 0.96
+    },
+    {
+      "model": "4. GPT-3.5-instruct 0914 ☁️",
+      "score": 65,
+      "costEuro": 0.36,
+      "speed": 2.35
+    },
+    {
+      "model": "5. GPT-3.5 v1-0301 ☁️",
+      "score": 61,
+      "costEuro": 0.36,
+      "speed": 1.76
+    },
+    {
+      "model": "6. Llama2 70B Hermes b8 🦙",
+      "score": 56,
+      "costEuro": 13.1,
+      "speed": 0.13
+    },
+    {
+      "model": "7. Mistral 7B Instruct f16 ✅",
+      "score": 50,
+      "costEuro": 0.42,
+      "speed": 2.63
+    },
+    {
+      "model": "8. Llama2 70B chat b4 🦙",
+      "score": 39,
+      "costEuro": 4.06,
+      "speed": 0.27
+    },
+    {
+      "model": "9. Llama2 13B Vicuna-1.5 f16 🦙",
+      "score": 36,
+      "costEuro": 0.78,
+      "speed": 1.39
+    },
+    {
+      "model": "10. Llama2 13B Hermes f16 🦙",
+      "score": 36,
+      "costEuro": 0.57,
+      "speed": 1.93
+    },
+    {
+      "model": "11. Llama2 13B Hermes b8 🦙",
+      "score": 35,
+      "costEuro": 3.65,
+      "speed": 0.3
+    },
+    {
+      "model": "12. Llama2 70B chat b8 🦙",
+      "score": 35,
+      "costEuro": 10.24,
+      "speed": 0.16
+    },
+    {
+      "model": "13. Llama2 13B chat f16 🦙",
+      "score": 27,
+      "costEuro": 0.64,
+      "speed": 1.71
+    },
+    {
+      "model": "14. Llama2 13B chat b8 🦙",
+      "score": 26,
+      "costEuro": 4.01,
+      "speed": 0.27
+    },
+    {
+      "model": "15. Llama2 7B chat f16 🦙",
+      "score": 24,
+      "costEuro": 0.69,
+      "speed": 1.58
+    },
+    {
+      "model": "16. Llama2 13B Puffin f16 🦙",
+      "score": 13,
+      "costEuro": 1.71,
+      "speed": 0.64
+    },
+    {
+      "model": "17. Llama2 13B Puffin b8 🦙",
+      "score": 12,
+      "costEuro": 7.94,
+      "speed": 0.14
+    },
+    {
+      "model": "18. Mistral 7B f16 ✅",
+      "score": 11,
+      "costEuro": 0.92,
+      "speed": 1.19
+    },
+    {
+      "model": "19. Llama2 7B f16 🦙",
+      "score": 6,
+      "costEuro": 1.08,
+      "speed": 1.01
+    }
+  ]
+}

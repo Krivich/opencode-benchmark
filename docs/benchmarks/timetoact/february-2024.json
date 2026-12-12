@@ -2,13 +2,13 @@
   "series": "timetoact",
   "source": {
     "title": "TIMETOACT GROUP — LLM Benchmark",
-    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/february-2024",
+    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/februar-2024",
     "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
     "publisher": "TIMETOACT GROUP",
     "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
   },
   "issue": "february-2024",
-  "generatedAt": "2026-09-11T09:40:27.306Z",
+  "generatedAt": "2026-12-12T21:27:14.784Z",
   "rows": [
     {
       "model": "1. GPT-4 v1/0314 ☁️",

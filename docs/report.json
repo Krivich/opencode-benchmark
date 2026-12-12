@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-08T01:18:31.018Z",
+  "generatedAt": "2026-12-12T21:26:35.663Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -15,12 +15,12 @@
     },
     "benchmark": {
       "title": "TIMETOACT GROUP — LLM Benchmark",
-      "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/september-2026",
+      "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/november-2026",
       "publisher": "TIMETOACT GROUP",
       "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners.",
       "series": "timetoact",
-      "issue": "september-2026",
-      "issues": 10
+      "issue": "november-2026",
+      "issues": 24
     }
   },
   "legal": {
@@ -50,7 +50,7 @@
       "model": "Qwen4 Max",
       "provider": "opencode-go",
       "modelId": "qwen4-max",
-      "score": 95,
+      "score": 96.1,
       "priceUsdPerSession": 3.092612,
       "mpPerSession": 20617.41,
       "quotaUsd": 15,
@@ -67,10 +67,66 @@
         "cacheWrite": 0.0122,
         "output": 0.1557
       },
-      "matchedBenchmarkName": "Qwen3.7 Max ⚠️ ⏳",
-      "similarity": 0.727,
-      "tier": "AMBIG",
-      "benchmarkIssue": "september-2026",
+      "matchedBenchmarkName": "Qwen4 Max",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "Grok 4.7 (≤ 200K tokens)",
+      "provider": "opencode-go",
+      "modelId": "grok-4.7",
+      "score": 91.2,
+      "priceUsdPerSession": 11.154066,
+      "mpPerSession": 74360.44,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 1,
+      "inputPerM": 2,
+      "outputPerM": 6,
+      "cacheReadPerM": 0.5,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.1489,
+        "cacheRead": 0.7935,
+        "cacheWrite": 0,
+        "output": 0.0576
+      },
+      "matchedBenchmarkName": "Grok 4.7",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "Grok 4.7 (> 200K tokens)",
+      "provider": "opencode-go",
+      "modelId": "grok-4.7",
+      "score": 91.2,
+      "priceUsdPerSession": 22.308132,
+      "mpPerSession": 148720.88,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 0,
+      "inputPerM": 4,
+      "outputPerM": 12,
+      "cacheReadPerM": 1,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.1489,
+        "cacheRead": 0.7935,
+        "cacheWrite": 0,
+        "output": 0.0576
+      },
+      "matchedBenchmarkName": "Grok 4.7",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
       "benchmarkFallback": false,
       "peakHours": null
     },
@@ -99,131 +155,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
-      "provider": "opencode-go",
-      "modelId": "deepseek-v4.1-flash",
-      "score": 90,
-      "priceUsdPerSession": 0.241877,
-      "mpPerSession": 241.88,
-      "quotaUsd": 100,
-      "multiplier": 0.6,
-      "walletMultiplier": 10,
-      "sessionsPerMonth": 413,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
-      "cacheReadPerM": 0.003,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.515,
-        "cacheRead": 0.2196,
-        "cacheWrite": 0,
-        "output": 0.2655
-      },
-      "matchedBenchmarkName": "DeepSeek V4 Flash 0731 (reasoning high) ⚠️",
-      "similarity": 0.75,
-      "tier": "AMBIG",
-      "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
-      "peakHours": {
-        "tz": "UTC",
-        "days": [
-          1,
-          5
-        ],
-        "ranges": [
-          [
-            1,
-            0,
-            4,
-            0
-          ],
-          [
-            6,
-            0,
-            10,
-            0
-          ]
-        ]
-      }
-    },
-    {
-      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
-      "provider": "opencode-go",
-      "modelId": "deepseek-v4.1-flash",
-      "score": 90,
-      "priceUsdPerSession": 0.483754,
-      "mpPerSession": 483.75,
-      "quotaUsd": 100,
-      "multiplier": 0.6,
-      "walletMultiplier": 10,
-      "sessionsPerMonth": 206,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.006,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.515,
-        "cacheRead": 0.2196,
-        "cacheWrite": 0,
-        "output": 0.2655
-      },
-      "matchedBenchmarkName": "DeepSeek V4 Flash 0731 (reasoning high) ⚠️",
-      "similarity": 0.75,
-      "tier": "AMBIG",
-      "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
-      "peakHours": {
-        "tz": "UTC",
-        "days": [
-          1,
-          5
-        ],
-        "ranges": [
-          [
-            1,
-            0,
-            4,
-            0
-          ],
-          [
-            6,
-            0,
-            10,
-            0
-          ]
-        ]
-      }
-    },
-    {
-      "model": "Claude Haiku 5.5 (≤ 100K tokens)",
-      "provider": "opencode-go",
-      "modelId": "claude-haiku-5-5",
-      "score": 90,
-      "priceUsdPerSession": 0.316089,
-      "mpPerSession": 2107.26,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 47,
-      "inputPerM": 0.1,
-      "outputPerM": 0.5,
-      "cacheReadPerM": 0.01,
-      "cacheWritePerM": 0.125,
-      "costSplit": {
-        "input": 0.2627,
-        "cacheRead": 0.56,
-        "cacheWrite": 0.008,
-        "output": 0.1693
-      },
-      "matchedBenchmarkName": "Claude Fable 5 (reasoning max) ☁️ ⏳",
-      "similarity": 0.625,
-      "tier": "AMBIG",
-      "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -251,7 +183,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -279,34 +211,34 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
-      "model": "Claude Haiku 5.5 (> 100K tokens)",
+      "model": "Gemini 4 Argon",
       "provider": "opencode-go",
-      "modelId": "claude-haiku-5-5",
-      "score": 90,
-      "priceUsdPerSession": 1.580445,
-      "mpPerSession": 10536.3,
+      "modelId": "gemini-4-argon",
+      "score": 89.3,
+      "priceUsdPerSession": 9.002398,
+      "mpPerSession": 60015.98,
       "quotaUsd": 15,
       "multiplier": 4,
       "walletMultiplier": 1.5,
-      "sessionsPerMonth": 9,
-      "inputPerM": 0.5,
-      "outputPerM": 2.5,
-      "cacheReadPerM": 0.05,
-      "cacheWritePerM": 0.625,
+      "sessionsPerMonth": 1,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.2,
+      "cacheWritePerM": 0,
       "costSplit": {
-        "input": 0.2627,
-        "cacheRead": 0.56,
-        "cacheWrite": 0.008,
-        "output": 0.1693
+        "input": 0.369,
+        "cacheRead": 0.3933,
+        "cacheWrite": 0,
+        "output": 0.2377
       },
-      "matchedBenchmarkName": "Claude Fable 5 (reasoning max) ☁️ ⏳",
-      "similarity": 0.625,
-      "tier": "AMBIG",
-      "benchmarkIssue": "september-2026",
+      "matchedBenchmarkName": "Gemini 4 Argon",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
       "benchmarkFallback": false,
       "peakHours": null
     },
@@ -335,7 +267,7 @@
       "similarity": 0.714,
       "tier": "AMBIG",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -363,7 +295,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -391,7 +323,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -419,7 +351,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": {
         "tz": "UTC",
         "days": [
@@ -467,7 +399,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": {
         "tz": "UTC",
         "days": [
@@ -515,7 +447,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -543,6 +475,62 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
+      "benchmarkFallback": true,
+      "peakHours": null
+    },
+    {
+      "model": "GPT-6 Luna (≤ 272K tokens)",
+      "provider": "opencode-go",
+      "modelId": "gpt-6-luna",
+      "score": 77.7,
+      "priceUsdPerSession": 0.316089,
+      "mpPerSession": 2107.26,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 47,
+      "inputPerM": 0.1,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.01,
+      "cacheWritePerM": 0.125,
+      "costSplit": {
+        "input": 0.2627,
+        "cacheRead": 0.56,
+        "cacheWrite": 0.008,
+        "output": 0.1693
+      },
+      "matchedBenchmarkName": "GPT-6 Luna",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "GPT-6 Luna (> 272K tokens)",
+      "provider": "opencode-go",
+      "modelId": "gpt-6-luna",
+      "score": 77.7,
+      "priceUsdPerSession": 0.605424,
+      "mpPerSession": 4036.16,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 24,
+      "inputPerM": 0.2,
+      "outputPerM": 0.75,
+      "cacheReadPerM": 0.02,
+      "cacheWritePerM": 0.25,
+      "costSplit": {
+        "input": 0.2743,
+        "cacheRead": 0.5848,
+        "cacheWrite": 0.0083,
+        "output": 0.1326
+      },
+      "matchedBenchmarkName": "GPT-6 Luna",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
       "benchmarkFallback": false,
       "peakHours": null
     },
@@ -571,7 +559,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -599,7 +587,7 @@
       "similarity": 1,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
-      "benchmarkFallback": false,
+      "benchmarkFallback": true,
       "peakHours": null
     },
     {
@@ -627,6 +615,186 @@
       "similarity": 0.9,
       "tier": "OK",
       "benchmarkIssue": "september-2026",
+      "benchmarkFallback": true,
+      "peakHours": null
+    },
+    {
+      "model": "Qwen3.8 Flash",
+      "provider": "opencode-go",
+      "modelId": "qwen3.8-flash",
+      "score": 75.6,
+      "priceUsdPerSession": 0.462123,
+      "mpPerSession": 1540.41,
+      "quotaUsd": 30,
+      "multiplier": 2,
+      "walletMultiplier": 3,
+      "sessionsPerMonth": 64,
+      "inputPerM": 0.15,
+      "outputPerM": 0.47,
+      "cacheReadPerM": 0.016,
+      "cacheWritePerM": 0.2,
+      "costSplit": {
+        "input": 0.2695,
+        "cacheRead": 0.6129,
+        "cacheWrite": 0.0087,
+        "output": 0.1088
+      },
+      "matchedBenchmarkName": "Qwen3.8 Flash ✅",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "score": 67.3,
+      "priceUsdPerSession": 0.241877,
+      "mpPerSession": 241.88,
+      "quotaUsd": 100,
+      "multiplier": 0.6,
+      "walletMultiplier": 10,
+      "sessionsPerMonth": 413,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash 1017 ✅",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "score": 67.3,
+      "priceUsdPerSession": 0.483754,
+      "mpPerSession": 483.75,
+      "quotaUsd": 100,
+      "multiplier": 0.6,
+      "walletMultiplier": 10,
+      "sessionsPerMonth": 206,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash 1017 ✅",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "Claude Haiku 5.5 (≤ 100K tokens)",
+      "provider": "opencode-go",
+      "modelId": "claude-haiku-5-5",
+      "score": 66.9,
+      "priceUsdPerSession": 0.316089,
+      "mpPerSession": 2107.26,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 47,
+      "inputPerM": 0.1,
+      "outputPerM": 0.5,
+      "cacheReadPerM": 0.01,
+      "cacheWritePerM": 0.125,
+      "costSplit": {
+        "input": 0.2627,
+        "cacheRead": 0.56,
+        "cacheWrite": 0.008,
+        "output": 0.1693
+      },
+      "matchedBenchmarkName": "Claude Haiku 5.5",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "Claude Haiku 5.5 (> 100K tokens)",
+      "provider": "opencode-go",
+      "modelId": "claude-haiku-5-5",
+      "score": 66.9,
+      "priceUsdPerSession": 1.580445,
+      "mpPerSession": 10536.3,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 9,
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
+      "cacheReadPerM": 0.05,
+      "cacheWritePerM": 0.625,
+      "costSplit": {
+        "input": 0.2627,
+        "cacheRead": 0.56,
+        "cacheWrite": 0.008,
+        "output": 0.1693
+      },
+      "matchedBenchmarkName": "Claude Haiku 5.5",
+      "similarity": 1,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
       "benchmarkFallback": false,
       "peakHours": null
     },
@@ -771,62 +939,6 @@
       "peakHours": null
     },
     {
-      "model": "Qwen3.8 Flash",
-      "provider": "opencode-go",
-      "modelId": "qwen3.8-flash",
-      "score": null,
-      "priceUsdPerSession": 0.462123,
-      "mpPerSession": 1540.41,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 64,
-      "inputPerM": 0.15,
-      "outputPerM": 0.47,
-      "cacheReadPerM": 0.016,
-      "cacheWritePerM": 0.2,
-      "costSplit": {
-        "input": 0.2695,
-        "cacheRead": 0.6129,
-        "cacheWrite": 0.0087,
-        "output": 0.1088
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "GPT-6 Luna (≤ 272K tokens)",
-      "provider": "opencode-go",
-      "modelId": "gpt-6-luna",
-      "score": null,
-      "priceUsdPerSession": 0.316089,
-      "mpPerSession": 2107.26,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 47,
-      "inputPerM": 0.1,
-      "outputPerM": 0.5,
-      "cacheReadPerM": 0.01,
-      "cacheWritePerM": 0.125,
-      "costSplit": {
-        "input": 0.2627,
-        "cacheRead": 0.56,
-        "cacheWrite": 0.008,
-        "output": 0.1693
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "MiniMax M3.1 Flash",
       "provider": "opencode-go",
       "modelId": "minimax-m3.1-flash",
@@ -939,34 +1051,6 @@
       "peakHours": null
     },
     {
-      "model": "GPT-6 Luna (> 272K tokens)",
-      "provider": "opencode-go",
-      "modelId": "gpt-6-luna",
-      "score": null,
-      "priceUsdPerSession": 0.605424,
-      "mpPerSession": 4036.16,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 24,
-      "inputPerM": 0.2,
-      "outputPerM": 0.75,
-      "cacheReadPerM": 0.02,
-      "cacheWritePerM": 0.25,
-      "costSplit": {
-        "input": 0.2743,
-        "cacheRead": 0.5848,
-        "cacheWrite": 0.0083,
-        "output": 0.1326
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "Step 5",
       "provider": "opencode-go",
       "modelId": "step-5",
@@ -1014,90 +1098,6 @@
         "cacheRead": 0.5609,
         "cacheWrite": 0.0064,
         "output": 0.1696
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "Gemini 4 Argon",
-      "provider": "opencode-go",
-      "modelId": "gemini-4-argon",
-      "score": null,
-      "priceUsdPerSession": 9.002398,
-      "mpPerSession": 60015.98,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 1,
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.2,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.369,
-        "cacheRead": 0.3933,
-        "cacheWrite": 0,
-        "output": 0.2377
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "Grok 4.7 (≤ 200K tokens)",
-      "provider": "opencode-go",
-      "modelId": "grok-4.7",
-      "score": null,
-      "priceUsdPerSession": 11.154066,
-      "mpPerSession": 74360.44,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 1,
-      "inputPerM": 2,
-      "outputPerM": 6,
-      "cacheReadPerM": 0.5,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.1489,
-        "cacheRead": 0.7935,
-        "cacheWrite": 0,
-        "output": 0.0576
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "Grok 4.7 (> 200K tokens)",
-      "provider": "opencode-go",
-      "modelId": "grok-4.7",
-      "score": null,
-      "priceUsdPerSession": 22.308132,
-      "mpPerSession": 148720.88,
-      "quotaUsd": 15,
-      "multiplier": 4,
-      "walletMultiplier": 1.5,
-      "sessionsPerMonth": 0,
-      "inputPerM": 4,
-      "outputPerM": 12,
-      "cacheReadPerM": 1,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.1489,
-        "cacheRead": 0.7935,
-        "cacheWrite": 0,
-        "output": 0.0576
       },
       "matchedBenchmarkName": null,
       "similarity": 0,
@@ -1174,9 +1174,44 @@
       "benchmarkIssue": null,
       "benchmarkFallback": false,
       "peakHours": null
+    },
+    {
+      "model": "Muse Ember 1.1 Free",
+      "provider": "opencode-go",
+      "modelId": "muse-ember-1.1-free",
+      "score": null,
+      "priceUsdPerSession": 0,
+      "mpPerSession": null,
+      "quotaUsd": 0,
+      "multiplier": null,
+      "walletMultiplier": null,
+      "sessionsPerMonth": null,
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "cacheReadPerM": 0,
+      "cacheWritePerM": 0,
+      "costSplit": null,
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
     }
   ],
   "ranked": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
+      "score": 67.3,
+      "mpPerSession": 241.9,
+      "scorePerMp": 0.278
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
+      "score": 67.3,
+      "mpPerSession": 483.8,
+      "scorePerMp": 0.139
+    },
     {
       "model": "GLM-5.3-Flash",
       "score": 84,
@@ -1184,10 +1219,28 @@
       "scorePerMp": 0.071
     },
     {
+      "model": "Qwen3.8 Flash",
+      "score": 75.6,
+      "mpPerSession": 1540.4,
+      "scorePerMp": 0.049
+    },
+    {
       "model": "Qwen3.7 Plus (≤ 256K tokens)",
       "score": 88,
       "mpPerSession": 2035.9,
       "scorePerMp": 0.043
+    },
+    {
+      "model": "GPT-6 Luna (≤ 272K tokens)",
+      "score": 77.7,
+      "mpPerSession": 2107.3,
+      "scorePerMp": 0.037
+    },
+    {
+      "model": "Claude Haiku 5.5 (≤ 100K tokens)",
+      "score": 66.9,
+      "mpPerSession": 2107.3,
+      "scorePerMp": 0.032
     },
     {
       "model": "MiniMax-M3 (≤ 512K tokens)",
@@ -1200,6 +1253,12 @@
       "score": 90,
       "mpPerSession": 4357.2,
       "scorePerMp": 0.021
+    },
+    {
+      "model": "GPT-6 Luna (> 272K tokens)",
+      "score": 77.7,
+      "mpPerSession": 4036.2,
+      "scorePerMp": 0.019
     },
     {
       "model": "MiniMax-M3 (> 512K tokens)",
@@ -1226,43 +1285,85 @@
       "scorePerMp": 0.011
     },
     {
-      "model": "MiniMax M4",
-      "score": 76,
-      "mpPerSession": 12541.3,
+      "model": "Claude Haiku 5.5 (> 100K tokens)",
+      "score": 66.9,
+      "mpPerSession": 10536.3,
       "scorePerMp": 0.006
-    },
-    {
-      "model": "DeepSeek V4 Pro (Peak)",
-      "score": 88,
-      "mpPerSession": 15325.5,
-      "scorePerMp": 0.006
-    },
-    {
-      "model": "Qwen3.8 Max",
-      "score": 91,
-      "mpPerSession": 45192.2,
-      "scorePerMp": 0.002
-    },
-    {
-      "model": "Kimi K3",
-      "score": 88,
-      "mpPerSession": 63117.1,
-      "scorePerMp": 0.001
     }
   ],
   "changes": {
-    "vs": "2026-12-07",
-    "benchmarkIssueChanged": false,
+    "vs": "2026-12-08",
+    "benchmarkIssueChanged": true,
     "items": [
       {
-        "kind": "quota",
-        "model": "Step 5",
-        "from": 15,
-        "to": 60
+        "kind": "score",
+        "model": "Claude Haiku 5.5 (> 100K tokens)",
+        "from": 90,
+        "to": 66.9
       },
       {
-        "kind": "removed",
-        "model": "Hy3",
+        "kind": "score",
+        "model": "Claude Haiku 5.5 (≤ 100K tokens)",
+        "from": 90,
+        "to": 66.9
+      },
+      {
+        "kind": "score",
+        "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
+        "from": 90,
+        "to": 67.3
+      },
+      {
+        "kind": "score",
+        "model": "DeepSeek V4.1 Flash 1017 (Peak)",
+        "from": 90,
+        "to": 67.3
+      },
+      {
+        "kind": "score",
+        "model": "Gemini 4 Argon",
+        "from": null,
+        "to": 89.3
+      },
+      {
+        "kind": "score",
+        "model": "GPT-6 Luna (> 272K tokens)",
+        "from": null,
+        "to": 77.7
+      },
+      {
+        "kind": "score",
+        "model": "GPT-6 Luna (≤ 272K tokens)",
+        "from": null,
+        "to": 77.7
+      },
+      {
+        "kind": "score",
+        "model": "Grok 4.7 (> 200K tokens)",
+        "from": null,
+        "to": 91.2
+      },
+      {
+        "kind": "score",
+        "model": "Grok 4.7 (≤ 200K tokens)",
+        "from": null,
+        "to": 91.2
+      },
+      {
+        "kind": "score",
+        "model": "Qwen3.8 Flash",
+        "from": null,
+        "to": 75.6
+      },
+      {
+        "kind": "score",
+        "model": "Qwen4 Max",
+        "from": 95,
+        "to": 96.1
+      },
+      {
+        "kind": "added",
+        "model": "Muse Ember 1.1 Free",
         "from": null,
         "to": null
       }

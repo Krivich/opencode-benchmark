@@ -1,0 +1,470 @@
+{
+  "series": "timetoact",
+  "source": {
+    "title": "TIMETOACT GROUP — LLM Benchmark",
+    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/benchmarks-llm-juli-24",
+    "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
+    "publisher": "TIMETOACT GROUP",
+    "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
+  },
+  "issue": "july-2024",
+  "generatedAt": "2026-12-12T21:26:31.171Z",
+  "rows": [
+    {
+      "model": "1. GPT-4o ☁️",
+      "score": 89,
+      "costEuro": 1.21,
+      "speed": 1.5
+    },
+    {
+      "model": "2. GPT-4 Turbo v5/2024-04-09 ☁️",
+      "score": 85,
+      "costEuro": 2.45,
+      "speed": 0.84
+    },
+    {
+      "model": "3. Google Gemini Pro 1.5 0801 ☁️",
+      "score": 85,
+      "costEuro": 1.48,
+      "speed": 0.83
+    },
+    {
+      "model": "4. GPT-4 v1/0314 ☁️",
+      "score": 78,
+      "costEuro": 7.04,
+      "speed": 1.31
+    },
+    {
+      "model": "5. Claude 3.5 Sonnet ☁️",
+      "score": 77,
+      "costEuro": 0.94,
+      "speed": 0.09
+    },
+    {
+      "model": "6. GPT-4 v2/0613 ☁️",
+      "score": 76,
+      "costEuro": 7.04,
+      "speed": 2.16
+    },
+    {
+      "model": "7. GPT-4 Turbo v4/0125-preview ☁️",
+      "score": 76,
+      "costEuro": 2.45,
+      "speed": 0.84
+    },
+    {
+      "model": "8. GPT-4o Mini ☁️",
+      "score": 75,
+      "costEuro": 0.04,
+      "speed": 1.46
+    },
+    {
+      "model": "9. Claude 3 Opus ☁️",
+      "score": 74,
+      "costEuro": 4.69,
+      "speed": 0.41
+    },
+    {
+      "model": "10. Meta Llama3.1 405B Instruct 🦙",
+      "score": 74,
+      "costEuro": 2.39,
+      "speed": 1.16
+    },
+    {
+      "model": "11. GPT-4 Turbo v3/1106-preview ☁️",
+      "score": 73,
+      "costEuro": 2.46,
+      "speed": 0.68
+    },
+    {
+      "model": "12. Mistral Large 123B v2/2407 ☁️",
+      "score": 73,
+      "costEuro": 0.86,
+      "speed": 1.02
+    },
+    {
+      "model": "13. Gemini Pro 1.5 0514 ☁️",
+      "score": 72,
+      "costEuro": 2.01,
+      "speed": 0.92
+    },
+    {
+      "model": "14. Meta Llama 3.1 70B Instruct f16 🦙",
+      "score": 72,
+      "costEuro": 1.79,
+      "speed": 0.9
+    },
+    {
+      "model": "15. Gemini Pro 1.5 0409 ☁️",
+      "score": 71,
+      "costEuro": 1.84,
+      "speed": 0.59
+    },
+    {
+      "model": "16. GPT-3.5 v2/0613 ☁️",
+      "score": 71,
+      "costEuro": 0.34,
+      "speed": 1.46
+    },
+    {
+      "model": "17. GPT-3.5 v3/1106 ☁️",
+      "score": 68,
+      "costEuro": 0.24,
+      "speed": 2.33
+    },
+    {
+      "model": "18. Gemini Pro 1.0 ☁️",
+      "score": 68,
+      "costEuro": 0.09,
+      "speed": 1.36
+    },
+    {
+      "model": "19. GPT-3.5 v4/0125 ☁️",
+      "score": 68,
+      "costEuro": 0.12,
+      "speed": 1.43
+    },
+    {
+      "model": "20. Gemini 1.5 Flash 0514 ☁️",
+      "score": 66,
+      "costEuro": 0.09,
+      "speed": 1.77
+    },
+    {
+      "model": "21. Cohere Command R+ ☁️",
+      "score": 66,
+      "costEuro": 0.83,
+      "speed": 1.9
+    },
+    {
+      "model": "22. Qwen1.5 32B Chat f16 ⚠️",
+      "score": 65,
+      "costEuro": 0.97,
+      "speed": 1.66
+    },
+    {
+      "model": "23. GPT-3.5-instruct 0914 ☁️",
+      "score": 65,
+      "costEuro": 0.35,
+      "speed": 2.15
+    },
+    {
+      "model": "24. Mistral Nemo 12B v1/2407 ☁️",
+      "score": 64,
+      "costEuro": 0.07,
+      "speed": 1.22
+    },
+    {
+      "model": "25. Mistral 7B OpenChat-3.5 v3 0106 f16 ✅",
+      "score": 64,
+      "costEuro": 0.32,
+      "speed": 3.39
+    },
+    {
+      "model": "26. Meta Llama 3 8B Instruct f16 🦙",
+      "score": 64,
+      "costEuro": 0.32,
+      "speed": 3.33
+    },
+    {
+      "model": "27. GPT-3.5 v1/0301 ☁️",
+      "score": 63,
+      "costEuro": 0.35,
+      "speed": 4.12
+    },
+    {
+      "model": "28. Gemma 7B OpenChat-3.5 v3 0106 f16 ✅",
+      "score": 63,
+      "costEuro": 0.21,
+      "speed": 5.09
+    },
+    {
+      "model": "29. Llama 3 8B OpenChat-3.6 20240522 f16 ✅",
+      "score": 62,
+      "costEuro": 0.28,
+      "speed": 3.79
+    },
+    {
+      "model": "30. Mistral 7B OpenChat-3.5 v1 f16 ✅",
+      "score": 62,
+      "costEuro": 0.49,
+      "speed": 2.2
+    },
+    {
+      "model": "31. Mistral 7B OpenChat-3.5 v2 1210 f16 ✅",
+      "score": 61,
+      "costEuro": 0.32,
+      "speed": 3.4
+    },
+    {
+      "model": "32. Starling 7B-alpha f16 ⚠️",
+      "score": 61,
+      "costEuro": 0.58,
+      "speed": 1.85
+    },
+    {
+      "model": "33. Yi 1.5 34B Chat f16 ⚠️",
+      "score": 60,
+      "costEuro": 1.18,
+      "speed": 1.37
+    },
+    {
+      "model": "34. Claude 3 Haiku ☁️",
+      "score": 60,
+      "costEuro": 0.08,
+      "speed": 0.52
+    },
+    {
+      "model": "35. Mixtral 8x22B API (Instruct) ☁️",
+      "score": 59,
+      "costEuro": 0.17,
+      "speed": 3.12
+    },
+    {
+      "model": "36. Meta Llama 3.1 8B Instruct f16 🦙",
+      "score": 59,
+      "costEuro": 0.45,
+      "speed": 2.41
+    },
+    {
+      "model": "37. Codestral Mamba 7B v1 ✅",
+      "score": 59,
+      "costEuro": 0.3,
+      "speed": 2.82
+    },
+    {
+      "model": "38. Meta Llama 3.1 70B Instruct b8 🦙",
+      "score": 58,
+      "costEuro": 5.28,
+      "speed": 0.31
+    },
+    {
+      "model": "39. Claude 3 Sonnet ☁️",
+      "score": 58,
+      "costEuro": 0.95,
+      "speed": 0.85
+    },
+    {
+      "model": "40. Qwen2 7B Instruct f32 ⚠️",
+      "score": 58,
+      "costEuro": 0.46,
+      "speed": 2.36
+    },
+    {
+      "model": "41. Mistral Large v1/2402 ☁️",
+      "score": 57,
+      "costEuro": 2.14,
+      "speed": 2.11
+    },
+    {
+      "model": "42. Anthropic Claude Instant v1.2 ☁️",
+      "score": 56,
+      "costEuro": 2.1,
+      "speed": 1.49
+    },
+    {
+      "model": "43. Anthropic Claude v2.0 ☁️",
+      "score": 55,
+      "costEuro": 2.19,
+      "speed": 0.4
+    },
+    {
+      "model": "44. Cohere Command R ☁️",
+      "score": 55,
+      "costEuro": 0.13,
+      "speed": 2.5
+    },
+    {
+      "model": "45. Qwen1.5 7B Chat f16 ⚠️",
+      "score": 55,
+      "costEuro": 0.29,
+      "speed": 3.76
+    },
+    {
+      "model": "46. Anthropic Claude v2.1 ☁️",
+      "score": 52,
+      "costEuro": 2.25,
+      "speed": 0.35
+    },
+    {
+      "model": "47. Mistral 7B OpenOrca f16 ☁️",
+      "score": 52,
+      "costEuro": 0.41,
+      "speed": 2.65
+    },
+    {
+      "model": "48. Qwen1.5 14B Chat f16 ⚠️",
+      "score": 51,
+      "costEuro": 0.36,
+      "speed": 3.03
+    },
+    {
+      "model": "49. Meta Llama 3 70B Instruct b8 🦙",
+      "score": 51,
+      "costEuro": 6.97,
+      "speed": 0.23
+    },
+    {
+      "model": "50. Mistral 7B Instruct v0.1 f16 ☁️",
+      "score": 50,
+      "costEuro": 0.75,
+      "speed": 1.43
+    },
+    {
+      "model": "51. Llama2 13B Vicuna-1.5 f16 🦙",
+      "score": 50,
+      "costEuro": 0.99,
+      "speed": 1.09
+    },
+    {
+      "model": "52. Google Recurrent Gemma 9B IT f16 ⚠️",
+      "score": 47,
+      "costEuro": 0.89,
+      "speed": 1.21
+    },
+    {
+      "model": "53. Codestral 22B v1 ✅",
+      "score": 46,
+      "costEuro": 0.3,
+      "speed": 4.03
+    },
+    {
+      "model": "54. Llama2 13B Hermes f16 🦙",
+      "score": 45,
+      "costEuro": 1,
+      "speed": 1.07
+    },
+    {
+      "model": "55. Llama2 13B Hermes b8 🦙",
+      "score": 43,
+      "costEuro": 4.79,
+      "speed": 0.22
+    },
+    {
+      "model": "56. Mistral Small v2/2402 ☁️",
+      "score": 43,
+      "costEuro": 0.18,
+      "speed": 3.21
+    },
+    {
+      "model": "57. Mistral Small v1/2312 (Mixtral) ☁️",
+      "score": 43,
+      "costEuro": 0.19,
+      "speed": 2.21
+    },
+    {
+      "model": "58. IBM Granite 34B Code Instruct f16 ☁️",
+      "score": 41,
+      "costEuro": 1.07,
+      "speed": 1.51
+    },
+    {
+      "model": "59. Mistral Medium v1/2312 ☁️",
+      "score": 41,
+      "costEuro": 0.81,
+      "speed": 0.35
+    },
+    {
+      "model": "60. Llama2 13B Puffin f16 🦙",
+      "score": 39,
+      "costEuro": 4.7,
+      "speed": 0.23
+    },
+    {
+      "model": "61. Mistral Tiny v1/2312 (7B Instruct v0.2) ☁️",
+      "score": 39,
+      "costEuro": 0.05,
+      "speed": 2.39
+    },
+    {
+      "model": "62. Llama2 13B Puffin b8 🦙",
+      "score": 38,
+      "costEuro": 8.34,
+      "speed": 0.13
+    },
+    {
+      "model": "63. Meta Llama2 13B chat f16 🦙",
+      "score": 34,
+      "costEuro": 0.75,
+      "speed": 1.44
+    },
+    {
+      "model": "64. Meta Llama2 13B chat b8 🦙",
+      "score": 33,
+      "costEuro": 3.27,
+      "speed": 0.33
+    },
+    {
+      "model": "65. Mistral 7B Zephyr-β f16 ✅",
+      "score": 32,
+      "costEuro": 0.46,
+      "speed": 2.34
+    },
+    {
+      "model": "66. Meta Llama2 7B chat f16 🦙",
+      "score": 31,
+      "costEuro": 0.56,
+      "speed": 1.93
+    },
+    {
+      "model": "67. Mistral 7B Notus-v1 f16 ⚠️",
+      "score": 30,
+      "costEuro": 0.75,
+      "speed": 1.43
+    },
+    {
+      "model": "68. Orca 2 13B f16 ⚠️",
+      "score": 30,
+      "costEuro": 0.95,
+      "speed": 1.14
+    },
+    {
+      "model": "69. Mistral 7B Instruct v0.2 f16 ☁️",
+      "score": 29,
+      "costEuro": 0.96,
+      "speed": 1.12
+    },
+    {
+      "model": "70. Mistral 7B v0.1 f16 ☁️",
+      "score": 26,
+      "costEuro": 0.87,
+      "speed": 1.23
+    },
+    {
+      "model": "71. Google Gemma 2B IT f16 ⚠️",
+      "score": 25,
+      "costEuro": 0.3,
+      "speed": 3.54
+    },
+    {
+      "model": "72. Microsoft Phi 3 Medium 4K Instruct f16 ⚠️",
+      "score": 23,
+      "costEuro": 0.82,
+      "speed": 1.32
+    },
+    {
+      "model": "73. Orca 2 7B f16 ⚠️",
+      "score": 20,
+      "costEuro": 0.78,
+      "speed": 1.38
+    },
+    {
+      "model": "74. Google Gemma 7B IT f16 ⚠️",
+      "score": 12,
+      "costEuro": 0.99,
+      "speed": 1.08
+    },
+    {
+      "model": "75. Meta Llama2 7B f16 🦙",
+      "score": 9,
+      "costEuro": 0.95,
+      "speed": 1.13
+    },
+    {
+      "model": "76. Yi 1.5 9B Chat f16 ⚠️",
+      "score": 8,
+      "costEuro": 1.41,
+      "speed": 0.76
+    }
+  ]
+}

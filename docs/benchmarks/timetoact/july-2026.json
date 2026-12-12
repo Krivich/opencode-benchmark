@@ -2,13 +2,13 @@
   "series": "timetoact",
   "source": {
     "title": "TIMETOACT GROUP — LLM Benchmark",
-    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/llm-benchmarks-july-2026",
+    "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/juli-2026",
     "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
     "publisher": "TIMETOACT GROUP",
     "copyright": "Copyright © TIMETOACT GROUP. All benchmark rights belong to their owners."
   },
   "issue": "july-2026",
-  "generatedAt": "2026-09-11T09:02:36.678Z",
+  "generatedAt": "2026-12-12T21:27:24.128Z",
   "rows": [
     {
       "model": "1. GPT o1 pro (manual) ☁️",
@@ -131,7 +131,7 @@
       "speed": 0.62
     },
     {
-      "model": "21. Google Gemini 1.5 Pro v2  ☁️",
+      "model": "21. Google Gemini 1.5 Pro v2 ☁️",
       "score": 88,
       "costEuro": 1,
       "speed": 1.18
@@ -263,7 +263,7 @@
       "speed": 0.55
     },
     {
-      "model": "43. Nous Llama 3.1 405B Hermes 3🦙",
+      "model": "43. Nous Llama 3.1 405B Hermes 3 🦙",
       "score": 81,
       "costEuro": 0.54,
       "speed": 0.49
@@ -335,7 +335,7 @@
       "speed": 0.79
     },
     {
-      "model": "55. Nous Llama 3.1 70B Hermes 3🦙",
+      "model": "55. Nous Llama 3.1 70B Hermes 3 🦙",
       "score": 78,
       "costEuro": 0.03,
       "speed": 0.42
@@ -353,7 +353,7 @@
       "speed": 0.41
     },
     {
-      "model": "58. Meta Llama 3.1 405B Instruct🦙",
+      "model": "58. Meta Llama 3.1 405B Instruct 🦙",
       "score": 77,
       "costEuro": 2.39,
       "speed": 1.16
@@ -413,13 +413,13 @@
       "speed": 0.42
     },
     {
-      "model": "68. Meta Llama 3.1 70B Instruct f16🦙",
+      "model": "68. Meta Llama 3.1 70B Instruct f16 🦙",
       "score": 75,
       "costEuro": 1.79,
       "speed": 0.9
     },
     {
-      "model": "69. Google Gemini 1.5 Flash v2  ☁️",
+      "model": "69. Google Gemini 1.5 Flash v2 ☁️",
       "score": 75,
       "costEuro": 0.06,
       "speed": 2.01
@@ -437,7 +437,7 @@
       "speed": 0.59
     },
     {
-      "model": "72. Meta Llama 3 70B Instruct🦙",
+      "model": "72. Meta Llama 3 70B Instruct 🦙",
       "score": 73,
       "costEuro": 0.06,
       "speed": 0.85
@@ -491,7 +491,7 @@
       "speed": 1.36
     },
     {
-      "model": "81. Meta Llama 3.2 90B Vision🦙",
+      "model": "81. Meta Llama 3.2 90B Vision 🦙",
       "score": 71,
       "costEuro": 0.23,
       "speed": 1.1
@@ -515,7 +515,7 @@
       "speed": 0.59
     },
     {
-      "model": "85. Meta Llama 3.3 70B Instruct🦙",
+      "model": "85. Meta Llama 3.3 70B Instruct 🦙",
       "score": 70,
       "costEuro": 0.1,
       "speed": 0.71
@@ -569,7 +569,7 @@
       "speed": 3.39
     },
     {
-      "model": "94. Meta Llama 3 8B Instruct f16🦙",
+      "model": "94. Meta Llama 3 8B Instruct f16 🦙",
       "score": 67,
       "costEuro": 0.32,
       "speed": 3.33
@@ -647,13 +647,13 @@
       "speed": 1.22
     },
     {
-      "model": "107. Meta Llama 3.2 11B Vision🦙",
+      "model": "107. Meta Llama 3.2 11B Vision 🦙",
       "score": 64,
       "costEuro": 0.04,
       "speed": 1.49
     },
     {
-      "model": "108. Nous Llama 3 8B Hermes 2 Theta🦙",
+      "model": "108. Nous Llama 3 8B Hermes 2 Theta 🦙",
       "score": 64,
       "costEuro": 0.05,
       "speed": 0.55
@@ -683,7 +683,7 @@
       "speed": 1.45
     },
     {
-      "model": "113. Meta Llama 3.1 8B Instruct f16🦙",
+      "model": "113. Meta Llama 3.1 8B Instruct f16 🦙",
       "score": 62,
       "costEuro": 0.45,
       "speed": 2.41
@@ -827,7 +827,7 @@
       "speed": 1.45
     },
     {
-      "model": "137. Llama2 13B Vicuna-1.5 f16🦙",
+      "model": "137. Llama2 13B Vicuna-1.5 f16 🦙",
       "score": 54,
       "costEuro": 0.99,
       "speed": 1.09
@@ -839,7 +839,7 @@
       "speed": 1.43
     },
     {
-      "model": "139. Meta Llama 3.2 3B🦙",
+      "model": "139. Meta Llama 3.2 3B 🦙",
       "score": 53,
       "costEuro": 0.01,
       "speed": 1.25
@@ -863,7 +863,7 @@
       "speed": 0.63
     },
     {
-      "model": "143. Nous Llama2 13B Hermes f16🦙",
+      "model": "143. Nous Llama2 13B Hermes f16 🦙",
       "score": 48,
       "costEuro": 1,
       "speed": 1.07
@@ -875,7 +875,7 @@
       "speed": 1.51
     },
     {
-      "model": "145. Meta Llama 3.2 1B🦙",
+      "model": "145. Meta Llama 3.2 1B 🦙",
       "score": 46,
       "costEuro": 0.02,
       "speed": 1.69
@@ -899,7 +899,7 @@
       "speed": 1.31
     },
     {
-      "model": "149. NVIDIA Llama 3.1 Nemotron 70B Instruct🦙",
+      "model": "149. NVIDIA Llama 3.1 Nemotron 70B Instruct 🦙",
       "score": 45,
       "costEuro": 0.09,
       "speed": 0.53
@@ -917,7 +917,7 @@
       "speed": 0.89
     },
     {
-      "model": "152. Llama2 13B Puffin f16🦙",
+      "model": "152. Llama2 13B Puffin f16 🦙",
       "score": 43,
       "costEuro": 4.7,
       "speed": 0.23
@@ -935,7 +935,7 @@
       "speed": 0.88
     },
     {
-      "model": "155. Meta Llama2 13B chat f16🦙",
+      "model": "155. Meta Llama2 13B chat f16 🦙",
       "score": 37,
       "costEuro": 0.75,
       "speed": 1.44
@@ -947,7 +947,7 @@
       "speed": 2.34
     },
     {
-      "model": "157. Meta Llama2 7B chat f16🦙",
+      "model": "157. Meta Llama2 7B chat f16 🦙",
       "score": 34,
       "costEuro": 0.56,
       "speed": 1.93
@@ -1007,7 +1007,7 @@
       "speed": 1.08
     },
     {
-      "model": "167. Meta Llama2 7B f16🦙",
+      "model": "167. Meta Llama2 7B f16 🦙",
       "score": 10,
       "costEuro": 0.95,
       "speed": 1.13

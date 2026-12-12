@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-08T01:18:31.018Z",
+  "generatedAt": "2026-12-12T21:24:44.618Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
@@ -511,6 +511,17 @@
       "model": "SubQ Savant 1.4 Free",
       "provider": "opencode-go",
       "modelId": "subq-savant-1.4-free",
+      "inputPerM": 0,
+      "outputPerM": 0,
+      "cacheReadPerM": 0,
+      "cacheWritePerM": 0,
+      "quotaUsd": 0,
+      "peakHours": null
+    },
+    {
+      "model": "Muse Ember 1.1 Free",
+      "provider": "opencode-go",
+      "modelId": "muse-ember-1.1-free",
       "inputPerM": 0,
       "outputPerM": 0,
       "cacheReadPerM": 0,
