@@ -113,7 +113,7 @@ idempotent re-run (second run must log `0 writes`, all `[skip]`).
 
 ## CI (OB-CI)
 
-- ✅ **OB-CI-01**: A scheduled workflow runs `npm ci && npm start` with `PAGES=1` every 6 hours (00/06/12/18 UTC) plus manual dispatch.
+- ✅ **OB-CI-01**: A scheduled workflow runs `npm ci && npm start` with `PAGES=1` every 6 hours (00/06/12/18 UTC) plus manual dispatch, **and on a push to `main` that touches the pipeline's own code** (`lib/**`, `opencode-benchmark.js`, `package*.json`, the workflow file itself) — a fix or a parser change proves itself against the live sites immediately instead of up to 6 hours later. Data-only pushes (`docs/`, `README.md`, i.e. the job's own output) are deliberately filtered out, so the job cannot re-trigger itself.
 - ✅ **OB-CI-02**: The workflow commits data only when `git status` for `docs/` + `README.md` is non-empty **excluding `docs/refresh.json`**; the heartbeat is committed on its own `chore: heartbeat` commit even when no data changed. It pushes whenever it has committed anything; an all-`[skip]` data run with an unchanged heartbeat still pushes nothing.
 - ✅ **OB-CI-03**: `SITE_URL` comes from a repository variable; when it is empty the workflow derives the origin from the repository (`https://<owner>.github.io/<repo>`), so the build never publishes relative canonical/OG/JSON-LD URLs (OB-RENDER-14).
 
