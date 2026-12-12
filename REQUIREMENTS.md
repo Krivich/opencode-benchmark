@@ -60,7 +60,7 @@ idempotent re-run (second run must log `0 writes`, all `[skip]`).
 - ✅ **OB-IDEM-02**: Volatile timestamps (`updated`/`generatedAt`/`savedAt`) are stripped before comparison, so they never trigger a diff on their own.
 - ✅ **OB-IDEM-03**: The log is the contract: `[write] <file>`, `[skip] <file> (unchanged)`, `[skip] <file> (no changes since snapshot …)`, `FATAL: …` — no ambiguous silence.
 - ✅ **OB-IDEM-04**: Daily history snapshots are sparse: a day equal to the previous snapshot adds no new file.
-- ✅ **OB-IDEM-05**: HTML/README embed the preserved `generatedAt` (the last real change), so a no-change run leaves them byte-identical.
+- ✅ **OB-IDEM-05**: HTML/README embed the preserved `generatedAt` (the last real change), so a no-change run leaves them byte-identical. Human-readable timestamps are printed in **UTC** (`YYYY-MM-DD HH:MM UTC`), never via the runner's locale/timezone: a locale-dependent rendering made every run on a differently-set machine rewrite the "Updated" line, which is a byte diff with no data behind it — a spurious data commit after each local run.
 - ✅ **OB-IDEM-06**: `docs/refresh.json` (the heartbeat, OB-DATA-14) is the **sole** exception: it is rewritten every run by design. Its `checkedAt` is deliberately **not** embedded in `docs/index.html` (that would rewrite the page every run); the client fetches the file instead, so every other artifact stays byte-identical on a no-op run. Its write is logged as `[write] … (heartbeat)` and CI excludes it from the data-change test.
 
 ## History & changes (OB-HIST)
