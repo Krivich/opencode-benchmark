@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.">
 <meta name="twitter:image" content="https://krivich.github.io/opencode-benchmark/og-image.png">
 <link rel="sitemap" type="application/xml" href="https://krivich.github.io/opencode-benchmark/sitemap.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-12T21:26:35.663Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-12T21:26:35.663Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-13T11:46:23.544Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-13T11:46:23.544Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -215,9 +215,9 @@
         against measured capability.</p>
       <div class="meta">
         <p class="sub">Session cost (one average task) and the share of the monthly quota it consumes.
-          Updated: <time datetime="2026-12-12T21:26:35.663Z">2026-12-12 21:26 UTC</time></p>
+          Updated: <time datetime="2026-12-13T11:46:23.544Z">2026-12-13 11:46 UTC</time></p>
         <p class="sub fresh" id="fresh"
-          data-changed="2026-12-12T21:26:35.663Z"
+          data-changed="2026-12-13T11:46:23.544Z"
           data-every="6"
           data-anchor="0"
           title="The page is rebuilt on a schedule. 'Checked' is when the updater last ran (even with no data changes); 'numbers changed' is when the values actually moved; 'next check' is the next scheduled run. A stale 'checked' means the updater is not running.">
@@ -949,6 +949,12 @@
       <thead><tr><th title="Link to that day’s full report JSON. History is sparse — a day with no data change adds no file, so a gap means unchanged, not lost.">Date</th><th class="num" title="Tariff rows that day — a jump means the price page grew new tariffs, which usually reshuffles every ranking below.">Models</th><th title="Top Score/mp of that day — the lead can change on a price edit alone, even with identical benchmark scores.">Best score/mp</th><th class="num" title="Change events versus the previous snapshot (added, removed, score, price, quota).">Δ changes</th></tr></thead>
       <tbody>
 <tr>
+        <td><a href="history/2026-12-13.json">2026-12-13</a></td>
+        <td class="num">39</td>
+        <td>DeepSeek V4.1 Flash 1017 (Off-Peak) · 0.278</td>
+        <td class="num">0</td>
+      </tr>
+<tr>
         <td><a href="history/2026-12-12.json">2026-12-12</a></td>
         <td class="num">39</td>
         <td>DeepSeek V4.1 Flash 1017 (Off-Peak) · 0.278</td>
@@ -1122,12 +1128,6 @@
         <td>DeepSeek V4.1 Flash (Off-Peak) · 0.364</td>
         <td class="num">1</td>
       </tr>
-<tr>
-        <td><a href="history/2026-11-09.json">2026-11-09</a></td>
-        <td class="num">41</td>
-        <td>DeepSeek V4.1 Flash (Off-Peak) · 0.364</td>
-        <td class="num">1</td>
-      </tr>
       </tbody>
     </table>
   </div>
@@ -1135,20 +1135,9 @@
 
   <div class="chgcard">
   <h2>What changed <span class="tt" title="Diff against the previous daily snapshot (docs/history/).">ⓘ</span></h2>
-  <p class="chg-issue">New monthly benchmark issue detected — scores below come from a fresh issue.</p>
+  
   <ul class="chgs">
-      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (&gt; 100K tokens) 90 → 66.9 ▼</li>
-      <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (≤ 100K tokens) 90 → 66.9 ▼</li>
-      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Off-Peak) 90 → 67.3 ▼</li>
-      <li class="chg bad"><b>score:</b> DeepSeek V4.1 Flash 1017 (Peak) 90 → 67.3 ▼</li>
-      <li class="chg good"><b>score:</b> Gemini 4 Argon — → 89.3 ▲</li>
-      <li class="chg good"><b>score:</b> GPT-6 Luna (&gt; 272K tokens) — → 77.7 ▲</li>
-      <li class="chg good"><b>score:</b> GPT-6 Luna (≤ 272K tokens) — → 77.7 ▲</li>
-      <li class="chg good"><b>score:</b> Grok 4.7 (&gt; 200K tokens) — → 91.2 ▲</li>
-      <li class="chg good"><b>score:</b> Grok 4.7 (≤ 200K tokens) — → 91.2 ▲</li>
-      <li class="chg good"><b>score:</b> Qwen3.8 Flash — → 75.6 ▲</li>
-      <li class="chg good"><b>score:</b> Qwen4 Max 95 → 96.1 ▲</li>
-      <li class="chg neu"><b>+ new tariff:</b> Muse Ember 1.1 Free</li>
+      <li class="chg empty">No changes vs 2026-12-12.</li>
   </ul>
 </div>
   <div class="chgcard">

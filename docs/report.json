@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-12T21:26:35.663Z",
+  "generatedAt": "2026-12-13T11:46:23.544Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1292,81 +1292,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-08",
-    "benchmarkIssueChanged": true,
-    "items": [
-      {
-        "kind": "score",
-        "model": "Claude Haiku 5.5 (> 100K tokens)",
-        "from": 90,
-        "to": 66.9
-      },
-      {
-        "kind": "score",
-        "model": "Claude Haiku 5.5 (≤ 100K tokens)",
-        "from": 90,
-        "to": 66.9
-      },
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
-        "from": 90,
-        "to": 67.3
-      },
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1017 (Peak)",
-        "from": 90,
-        "to": 67.3
-      },
-      {
-        "kind": "score",
-        "model": "Gemini 4 Argon",
-        "from": null,
-        "to": 89.3
-      },
-      {
-        "kind": "score",
-        "model": "GPT-6 Luna (> 272K tokens)",
-        "from": null,
-        "to": 77.7
-      },
-      {
-        "kind": "score",
-        "model": "GPT-6 Luna (≤ 272K tokens)",
-        "from": null,
-        "to": 77.7
-      },
-      {
-        "kind": "score",
-        "model": "Grok 4.7 (> 200K tokens)",
-        "from": null,
-        "to": 91.2
-      },
-      {
-        "kind": "score",
-        "model": "Grok 4.7 (≤ 200K tokens)",
-        "from": null,
-        "to": 91.2
-      },
-      {
-        "kind": "score",
-        "model": "Qwen3.8 Flash",
-        "from": null,
-        "to": 75.6
-      },
-      {
-        "kind": "score",
-        "model": "Qwen4 Max",
-        "from": 95,
-        "to": 96.1
-      },
-      {
-        "kind": "added",
-        "model": "Muse Ember 1.1 Free",
-        "from": null,
-        "to": null
-      }
-    ]
+    "vs": "2026-12-12",
+    "benchmarkIssueChanged": false,
+    "items": []
   }
 }
