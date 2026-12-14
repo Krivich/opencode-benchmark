@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-14T03:17:38.946Z",
+  "generatedAt": "2026-12-14T19:15:13.648Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -42,8 +42,9 @@
     "monthlyPoolUsd": 60
   },
   "refresh": {
-    "everyHours": 6,
-    "anchorHourUtc": 0
+    "everyHours": 1,
+    "anchorHourUtc": 0,
+    "anchorMinuteUtc": 17
   },
   "rows": [
     {
@@ -647,102 +648,6 @@
       "peakHours": null
     },
     {
-      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
-      "provider": "opencode-go",
-      "modelId": "deepseek-v4.1-flash",
-      "score": 67.3,
-      "priceUsdPerSession": 0.241877,
-      "mpPerSession": 241.88,
-      "quotaUsd": 100,
-      "multiplier": 0.6,
-      "walletMultiplier": 10,
-      "sessionsPerMonth": 413,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
-      "cacheReadPerM": 0.003,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.515,
-        "cacheRead": 0.2196,
-        "cacheWrite": 0,
-        "output": 0.2655
-      },
-      "matchedBenchmarkName": "DeepSeek V4.1 Flash 1017 ✅",
-      "similarity": 1,
-      "tier": "OK",
-      "benchmarkIssue": "november-2026",
-      "benchmarkFallback": false,
-      "peakHours": {
-        "tz": "UTC",
-        "days": [
-          1,
-          5
-        ],
-        "ranges": [
-          [
-            1,
-            0,
-            4,
-            0
-          ],
-          [
-            6,
-            0,
-            10,
-            0
-          ]
-        ]
-      }
-    },
-    {
-      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
-      "provider": "opencode-go",
-      "modelId": "deepseek-v4.1-flash",
-      "score": 67.3,
-      "priceUsdPerSession": 0.483754,
-      "mpPerSession": 483.75,
-      "quotaUsd": 100,
-      "multiplier": 0.6,
-      "walletMultiplier": 10,
-      "sessionsPerMonth": 206,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.006,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.515,
-        "cacheRead": 0.2196,
-        "cacheWrite": 0,
-        "output": 0.2655
-      },
-      "matchedBenchmarkName": "DeepSeek V4.1 Flash 1017 ✅",
-      "similarity": 1,
-      "tier": "OK",
-      "benchmarkIssue": "november-2026",
-      "benchmarkFallback": false,
-      "peakHours": {
-        "tz": "UTC",
-        "days": [
-          1,
-          5
-        ],
-        "ranges": [
-          [
-            1,
-            0,
-            4,
-            0
-          ],
-          [
-            6,
-            0,
-            10,
-            0
-          ]
-        ]
-      }
-    },
-    {
       "model": "Claude Haiku 5.5 (≤ 100K tokens)",
       "provider": "opencode-go",
       "modelId": "claude-haiku-5-5",
@@ -797,6 +702,102 @@
       "benchmarkIssue": "november-2026",
       "benchmarkFallback": false,
       "peakHours": null
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "score": 63,
+      "priceUsdPerSession": 0.241877,
+      "mpPerSession": 241.88,
+      "quotaUsd": 100,
+      "multiplier": 0.6,
+      "walletMultiplier": 10,
+      "sessionsPerMonth": 413,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "cacheReadPerM": 0.003,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash ✅",
+      "similarity": 0.792,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 (Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "score": 63,
+      "priceUsdPerSession": 0.483754,
+      "mpPerSession": 483.75,
+      "quotaUsd": 100,
+      "multiplier": 0.6,
+      "walletMultiplier": 10,
+      "sessionsPerMonth": 206,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash ✅",
+      "similarity": 0.792,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
     },
     {
       "model": "Hy4 flash",
@@ -1201,16 +1202,16 @@
   ],
   "ranked": [
     {
-      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
-      "score": 67.3,
+      "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
+      "score": 63,
       "mpPerSession": 241.9,
-      "scorePerMp": 0.278
+      "scorePerMp": 0.26
     },
     {
-      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
-      "score": 67.3,
+      "model": "DeepSeek V4.1 Flash 1214 (Peak)",
+      "score": 63,
       "mpPerSession": 483.8,
-      "scorePerMp": 0.139
+      "scorePerMp": 0.13
     },
     {
       "model": "GLM-5.3-Flash",
@@ -1294,6 +1295,31 @@
   "changes": {
     "vs": "2026-12-13",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "DeepSeek V4.1 Flash 1214 (Peak)",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "DeepSeek V4.1 Flash 1017 (Peak)",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }

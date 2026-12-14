@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.">
 <meta name="twitter:image" content="https://krivich.github.io/opencode-benchmark/og-image.png">
 <link rel="sitemap" type="application/xml" href="https://krivich.github.io/opencode-benchmark/sitemap.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-14T03:17:38.946Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-14T03:17:38.946Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://krivich.github.io/opencode-benchmark/#website","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go × TIMETOACT LLM Benchmark","alternateName":"OpenCode Go pricing","publisher":{"@type":"Organization","name":"opencode-benchmark"}},{"@type":"WebPage","@id":"https://krivich.github.io/opencode-benchmark/#webpage","url":"https://krivich.github.io/opencode-benchmark/","name":"OpenCode Go pricing: which model gives the most per dollar?","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","isPartOf":{"@id":"https://krivich.github.io/opencode-benchmark/#website"},"dateModified":"2026-12-14T19:15:13.648Z","inLanguage":"en","mainEntity":{"@id":"https://krivich.github.io/opencode-benchmark/#dataset"}},{"@type":"Dataset","@id":"https://krivich.github.io/opencode-benchmark/#dataset","name":"OpenCode Go tariff pricing vs TIMETOACT LLM benchmark scores","description":"One agent task costs $0.14–$22.31 on OpenCode Go — a 160× spread for identical work. Every tariff priced per session, with benchmark scores only where measured.","url":"https://krivich.github.io/opencode-benchmark/","dateModified":"2026-12-14T19:15:13.648Z","creator":{"@type":"Organization","name":"opencode-benchmark"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":["OpenCode","OpenCode Go","LLM","benchmark","pricing","quota","TIMETOACT"],"distribution":[{"@type":"DataDownload","name":"Full report — every tariff joined with its benchmark score, session cost and quota share","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/report.json"},{"@type":"DataDownload","name":"Normalized OpenCode Go pricing — rates, monthly limits, peak/off-peak windows","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/tariffs/opencode-go.json"},{"@type":"DataDownload","name":"TIMETOACT monthly benchmark issues, one JSON per measurement","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/benchmarks/timetoact/index.json"},{"@type":"DataDownload","name":"Daily snapshots of the report — the time series behind the change log","encodingFormat":"application/json","contentUrl":"https://krivich.github.io/opencode-benchmark/history/index.json"}]}]}</script>
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -194,8 +194,8 @@
       <p class="tagline">Tariffs hide the real price behind quota multipliers and context splits. Here's what one
         average task actually costs — a full session (~147 turns), not a single request — and how smart each model is.</p>
       <p class="answer"><b>Short answer:</b> among the 15 measured tariffs,
-        DeepSeek V4.1 Flash 1017 (Off-Peak) gives the most score per slice of the plan —
-        67 points for $0.24 a task,
+        DeepSeek V4.1 Flash 1214 (Off-Peak) gives the most score per slice of the plan —
+        63 points for $0.24 a task,
         0.2% of the $10/mo plan.
         The cheapest tasks (from $0.14) are unmeasured, so they stay unranked.
         <span class="cover" title="Benchmark coverage decides what the ranking can claim: ✓ = the issue measured this exact model and only those rows are ranked; ⚠ = only a similar name was measured (a different build — see the Match column); — = never measured (unknown, not bad).">Coverage:
@@ -215,11 +215,12 @@
         against measured capability.</p>
       <div class="meta">
         <p class="sub">Session cost (one average task) and the share of the monthly quota it consumes.
-          Updated: <time datetime="2026-12-14T03:17:38.946Z">2026-12-14 03:17 UTC</time></p>
+          Updated: <time datetime="2026-12-14T19:15:13.648Z">2026-12-14 19:15 UTC</time></p>
         <p class="sub fresh" id="fresh"
-          data-changed="2026-12-14T03:17:38.946Z"
-          data-every="6"
+          data-changed="2026-12-14T19:15:13.648Z"
+          data-every="1"
           data-anchor="0"
+          data-anchor-minute="17"
           title="The page is rebuilt on a schedule. 'Checked' is when the updater last ran (even with no data changes); 'numbers changed' is when the values actually moved; 'next check' is the next scheduled run. A stale 'checked' means the updater is not running.">
           <span class="dot" aria-hidden="true"></span>
           <span id="fresh-age">…</span>
@@ -306,8 +307,8 @@
     </tr>
 <tr>
       <td class="num idx">4</td>
-      <td class="model">DeepSeek V4.1 Flash 1017 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-      <td class="num">67</td>
+      <td class="model">DeepSeek V4.1 Flash 1214 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+      <td class="num">63</td>
       <td class="num"><span title="of one session&#39;s bill: 52% fresh input, 22% cache-read, 0% cache-write, 27% output">$0.242</span></td>
       <td class="num"><strong>242</strong></td>
       <td class="num">$100</td>
@@ -316,7 +317,7 @@
       <td class="num">$0.15</td>
       <td class="num">$0.003</td>
       <td class="num">$0.6</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash 1017 <span class="ic" title="Open source, unrestricted local use">✅</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash <span class="ic" title="Open source, unrestricted local use">✅</span></td>
     </tr>
 <tr>
       <td class="num idx">5</td>
@@ -334,8 +335,8 @@
     </tr>
 <tr>
       <td class="num idx">6</td>
-      <td class="model">DeepSeek V4.1 Flash 1017 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-      <td class="num">67</td>
+      <td class="model">DeepSeek V4.1 Flash 1214 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+      <td class="num">63</td>
       <td class="num"><span title="of one session&#39;s bill: 52% fresh input, 22% cache-read, 0% cache-write, 27% output">$0.484</span></td>
       <td class="num"><strong>484</strong></td>
       <td class="num">$100</td>
@@ -344,7 +345,7 @@
       <td class="num">$0.3</td>
       <td class="num">$0.006</td>
       <td class="num">$1.2</td>
-      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash 1017 <span class="ic" title="Open source, unrestricted local use">✅</span></td>
+      <td class="match"><span class="tier tier-ok" title="Confident match — name similarity ≥ 0.85, or exact substring (e.g. "Hy3" inside "Tencent Hy3").">✓</span> DeepSeek V4.1 Flash <span class="ic" title="Open source, unrestricted local use">✅</span></td>
     </tr>
 <tr>
       <td class="num idx">7</td>
@@ -819,17 +820,17 @@
       <tbody>
 <tr>
     <td class="num idx">1</td>
-    <td class="model">DeepSeek V4.1 Flash 1017 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-    <td class="num">67</td>
+    <td class="model">DeepSeek V4.1 Flash 1214 (Off-Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;off&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+    <td class="num">63</td>
     <td class="num">242</td>
-    <td class="num"><strong>0.278</strong></td>
+    <td class="num"><strong>0.260</strong></td>
   </tr>
 <tr>
     <td class="num idx">2</td>
-    <td class="model">DeepSeek V4.1 Flash 1017 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
-    <td class="num">67</td>
+    <td class="model">DeepSeek V4.1 Flash 1214 (Peak)<span class="pk" data-peak='{&quot;tz&quot;:&quot;UTC&quot;,&quot;days&quot;:[1,5],&quot;ranges&quot;:[[1,0,4,0],[6,0,10,0]],&quot;variant&quot;:&quot;peak&quot;}' title="Peak/Off-Peak tariff">⚡</span></td>
+    <td class="num">63</td>
     <td class="num">484</td>
-    <td class="num"><strong>0.139</strong></td>
+    <td class="num"><strong>0.130</strong></td>
   </tr>
 <tr>
     <td class="num idx">3</td>
@@ -951,8 +952,8 @@
 <tr>
         <td><a href="history/2026-12-14.json">2026-12-14</a></td>
         <td class="num">39</td>
-        <td>DeepSeek V4.1 Flash 1017 (Off-Peak) · 0.278</td>
-        <td class="num">0</td>
+        <td>DeepSeek V4.1 Flash 1214 (Off-Peak) · 0.260</td>
+        <td class="num">4</td>
       </tr>
 <tr>
         <td><a href="history/2026-12-13.json">2026-12-13</a></td>
@@ -1137,12 +1138,20 @@
   <h2>What changed <span class="tt" title="Diff against the previous daily snapshot (docs/history/).">ⓘ</span></h2>
   
   <ul class="chgs">
-      <li class="chg empty">No changes vs 2026-12-13.</li>
+      <li class="chg neu"><b>+ new tariff:</b> DeepSeek V4.1 Flash 1214 (Off-Peak)</li>
+      <li class="chg neu"><b>+ new tariff:</b> DeepSeek V4.1 Flash 1214 (Peak)</li>
+      <li class="chg neu"><b>− removed:</b> DeepSeek V4.1 Flash 1017 (Off-Peak)</li>
+      <li class="chg neu"><b>− removed:</b> DeepSeek V4.1 Flash 1017 (Peak)</li>
   </ul>
 </div>
   <div class="chgcard">
   <h2>Recent changes <span class="tt" title="The last days on which something actually changed. Unchanged days are not snapshotted, so a critical event stays listed here until newer changes push it out.">ⓘ</span></h2>
   <ul class="chgs">
+<li class="chg-date">2026-12-14 <span class="sub">vs 2026-12-13</span></li>
+      <li class="chg neu"><b>+ new tariff:</b> DeepSeek V4.1 Flash 1214 (Off-Peak)</li>
+      <li class="chg neu"><b>+ new tariff:</b> DeepSeek V4.1 Flash 1214 (Peak)</li>
+      <li class="chg neu"><b>− removed:</b> DeepSeek V4.1 Flash 1017 (Off-Peak)</li>
+      <li class="chg neu"><b>− removed:</b> DeepSeek V4.1 Flash 1017 (Peak)</li>
 <li class="chg-date">2026-12-12 <span class="sub">vs 2026-12-08</span></li>
       <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (&gt; 100K tokens) 90 → 66.9 ▼</li>
       <li class="chg bad"><b>score:</b> Claude Haiku 5.5 (≤ 100K tokens) 90 → 66.9 ▼</li>
@@ -1163,9 +1172,6 @@
       <li class="chg neu"><b>− removed:</b> Hy4 preview</li>
 <li class="chg-date">2026-12-06 <span class="sub">vs 2026-12-05</span></li>
       <li class="chg neu"><b>+ new tariff:</b> SubQ Savant 1.4 Free</li>
-<li class="chg-date">2026-12-04 <span class="sub">vs 2026-12-03</span></li>
-      <li class="chg neu"><b>+ new tariff:</b> GLM-5.4</li>
-      <li class="chg neu"><b>+ new tariff:</b> MiniMax M4</li>
   </ul>
 </div>
 
@@ -1530,8 +1536,9 @@
   var ageEl = document.getElementById('fresh-age');
   var changed = Date.parse(el.getAttribute('data-changed'));
   var checked = Date.parse(el.getAttribute('data-checked'));
-  var every = parseInt(el.getAttribute('data-every'), 10) || 6;
+  var every = parseInt(el.getAttribute('data-every'), 10) || 1;
   var anchor = parseInt(el.getAttribute('data-anchor'), 10) || 0;
+  var anchorMinute = parseInt(el.getAttribute('data-anchor-minute'), 10) || 0;
   if (!isFinite(changed)) changed = checked;
   // checked is unknown server-side on purpose: putting it in the HTML would rewrite the
   // page on every run and break the byte-identical no-op contract. It comes from refresh.json.
@@ -1549,11 +1556,11 @@
     return d + 'd ' + rh + 'h';
   }
 
-  // Next scheduled run on the UTC wall-clock grid: the first anchor-hour boundary
+  // Next scheduled run on the UTC wall-clock grid: the first anchor boundary
   // strictly after now. Computed in UTC because the cron is UTC and visitors are not.
   function nextRun(nowMs) {
     var step = every * 3600000;
-    var base = Date.UTC(1970, 0, 1, anchor, 0, 0);
+    var base = Date.UTC(1970, 0, 1, anchor, anchorMinute, 0);
     var n = Math.ceil((nowMs - base) / step);
     var t = base + n * step;
     if (t <= nowMs) t += step;
@@ -1589,6 +1596,7 @@
         if (isFinite(t)) checked = t;
         if (j.everyHours) every = j.everyHours;
         if (j.anchorHourUtc != null) anchor = j.anchorHourUtc;
+        if (j.anchorMinuteUtc != null) anchorMinute = j.anchorMinuteUtc;
       }
       render();
     })

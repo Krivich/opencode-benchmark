@@ -1,6 +1,7 @@
 {
-  "checkedAt": "2026-12-14T03:17:38.961Z",
-  "everyHours": 6,
+  "checkedAt": "2026-12-14T19:15:13.658Z",
+  "everyHours": 1,
   "anchorHourUtc": 0,
-  "generatedAt": "2026-12-14T03:17:38.946Z"
+  "anchorMinuteUtc": 17,
+  "generatedAt": "2026-12-14T19:15:13.648Z"
 }

@@ -18,10 +18,10 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-12T21:24:44.618Z",
+  "generatedAt": "2026-12-14T19:15:13.647Z",
   "tariffs": [
     {
-      "model": "DeepSeek V4.1 Flash 1017 (Off-Peak)",
+      "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
       "provider": "opencode-go",
       "modelId": "deepseek-v4.1-flash",
       "inputPerM": 0.15,
@@ -52,7 +52,7 @@
       }
     },
     {
-      "model": "DeepSeek V4.1 Flash 1017 (Peak)",
+      "model": "DeepSeek V4.1 Flash 1214 (Peak)",
       "provider": "opencode-go",
       "modelId": "deepseek-v4.1-flash",
       "inputPerM": 0.3,
