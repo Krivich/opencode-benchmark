@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-16T07:24:50.770Z",
+  "generatedAt": "2026-12-16T18:59:15.780Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -480,6 +480,34 @@
       "peakHours": null
     },
     {
+      "model": "Muse Ember 1.1",
+      "provider": "opencode-go",
+      "modelId": "muse-ember-1.1",
+      "score": 78,
+      "priceUsdPerSession": 0.130988,
+      "mpPerSession": 218.31,
+      "quotaUsd": 60,
+      "multiplier": 1,
+      "walletMultiplier": 6,
+      "sessionsPerMonth": 458,
+      "inputPerM": 0.07,
+      "outputPerM": 0.35,
+      "cacheReadPerM": 0.002,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.4438,
+        "cacheRead": 0.2703,
+        "cacheWrite": 0,
+        "output": 0.2859
+      },
+      "matchedBenchmarkName": "Muse Glimmer 30B ✅",
+      "similarity": 0.563,
+      "tier": "AMBIG",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "GPT-6 Luna (≤ 272K tokens)",
       "provider": "opencode-go",
       "modelId": "gpt-6-luna",
@@ -924,62 +952,6 @@
       "peakHours": null
     },
     {
-      "model": "Muse Spark 1.2 Contributor",
-      "provider": "opencode-go",
-      "modelId": "muse-spark-1.2-contributor",
-      "score": null,
-      "priceUsdPerSession": 0.139848,
-      "mpPerSession": 233.08,
-      "quotaUsd": 60,
-      "multiplier": 1,
-      "walletMultiplier": 6,
-      "sessionsPerMonth": 429,
-      "inputPerM": 0.1,
-      "outputPerM": 0.2,
-      "cacheReadPerM": 0.002,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.5938,
-        "cacheRead": 0.2532,
-        "cacheWrite": 0,
-        "output": 0.153
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
-      "model": "Muse Spark 1.3 Contributor",
-      "provider": "opencode-go",
-      "modelId": "muse-spark-1.3-contributor",
-      "score": null,
-      "priceUsdPerSession": 0.139848,
-      "mpPerSession": 233.08,
-      "quotaUsd": 60,
-      "multiplier": 1,
-      "walletMultiplier": 6,
-      "sessionsPerMonth": 429,
-      "inputPerM": 0.1,
-      "outputPerM": 0.2,
-      "cacheReadPerM": 0.002,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.5938,
-        "cacheRead": 0.2532,
-        "cacheWrite": 0,
-        "output": 0.153
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "MiMo-V2.6-Flash",
       "provider": "opencode-go",
       "modelId": "mimo-v2.6-flash",
@@ -1271,29 +1243,6 @@
       "benchmarkIssue": null,
       "benchmarkFallback": false,
       "peakHours": null
-    },
-    {
-      "model": "Muse Ember 1.1 Free",
-      "provider": "opencode-go",
-      "modelId": "muse-ember-1.1-free",
-      "score": null,
-      "priceUsdPerSession": 0,
-      "mpPerSession": null,
-      "quotaUsd": 0,
-      "multiplier": null,
-      "walletMultiplier": null,
-      "sessionsPerMonth": null,
-      "inputPerM": 0,
-      "outputPerM": 0,
-      "cacheReadPerM": 0,
-      "cacheWritePerM": 0,
-      "costSplit": null,
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
     }
   ],
   "ranked": [
@@ -1401,6 +1350,30 @@
       {
         "kind": "added",
         "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "Muse Ember 1.1",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Muse Ember 1.1 Free",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Muse Spark 1.2 Contributor",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Muse Spark 1.3 Contributor",
         "from": null,
         "to": null
       }
