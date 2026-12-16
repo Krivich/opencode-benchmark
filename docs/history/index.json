@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:44:19.388Z",
+  "updated": "2026-12-16T07:24:50.770Z",
   "snapshots": [
     {
       "date": "2026-09-08",
@@ -728,6 +728,14 @@
       "models": 39,
       "best": "DeepSeek V4.1 Flash 1214 (Off-Peak) · 0.260",
       "changes": 0
+    },
+    {
+      "date": "2026-12-16",
+      "file": "history/2026-12-16.json",
+      "generatedAt": "2026-12-16T07:24:50.770Z",
+      "models": 41,
+      "best": "DeepSeek V4.1 Flash 1214 (Off-Peak) · 0.260",
+      "changes": 2
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-15T14:44:19.388Z",
+  "generatedAt": "2026-12-16T07:24:50.770Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -800,6 +800,102 @@
       }
     },
     {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash-fast",
+      "score": 63,
+      "priceUsdPerSession": 0.483754,
+      "mpPerSession": 2418.77,
+      "quotaUsd": 20,
+      "multiplier": 3,
+      "walletMultiplier": 2,
+      "sessionsPerMonth": 41,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash ✅",
+      "similarity": 0.655,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash-fast",
+      "score": 63,
+      "priceUsdPerSession": 0.967508,
+      "mpPerSession": 4837.54,
+      "quotaUsd": 20,
+      "multiplier": 3,
+      "walletMultiplier": 2,
+      "sessionsPerMonth": 20,
+      "inputPerM": 0.6,
+      "outputPerM": 2.4,
+      "cacheReadPerM": 0.012,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
+      },
+      "matchedBenchmarkName": "DeepSeek V4.1 Flash ✅",
+      "similarity": 0.655,
+      "tier": "OK",
+      "benchmarkIssue": "november-2026",
+      "benchmarkFallback": false,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
       "model": "Hy4 flash",
       "provider": "opencode-go",
       "modelId": "hy4-flash",
@@ -1250,6 +1346,12 @@
       "scorePerMp": 0.032
     },
     {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
+      "score": 63,
+      "mpPerSession": 2418.8,
+      "scorePerMp": 0.026
+    },
+    {
       "model": "GPT-5.6 Luna (≤ 272K tokens)",
       "score": 90,
       "mpPerSession": 4357.2,
@@ -1274,27 +1376,34 @@
       "scorePerMp": 0.014
     },
     {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+      "score": 63,
+      "mpPerSession": 4837.5,
+      "scorePerMp": 0.013
+    },
+    {
       "model": "DeepSeek V4 Pro (Off-Peak)",
       "score": 88,
       "mpPerSession": 7662.7,
       "scorePerMp": 0.011
-    },
-    {
-      "model": "GPT-5.6 Luna (> 272K tokens)",
-      "score": 90,
-      "mpPerSession": 8286.4,
-      "scorePerMp": 0.011
-    },
-    {
-      "model": "Claude Haiku 5.5 (> 100K tokens)",
-      "score": 66.9,
-      "mpPerSession": 10536.3,
-      "scorePerMp": 0.006
     }
   ],
   "changes": {
-    "vs": "2026-12-14",
+    "vs": "2026-12-15",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }

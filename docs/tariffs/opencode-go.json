@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-14T19:15:13.647Z",
+  "generatedAt": "2026-12-16T07:24:50.770Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -528,6 +528,68 @@
       "cacheWritePerM": 0,
       "quotaUsd": 0,
       "peakHours": null
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash-fast",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0,
+      "quotaUsd": 20,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash-fast",
+      "inputPerM": 0.6,
+      "outputPerM": 2.4,
+      "cacheReadPerM": 0.012,
+      "cacheWritePerM": 0,
+      "quotaUsd": 20,
+      "peakHours": {
+        "tz": "UTC",
+        "days": [
+          1,
+          5
+        ],
+        "ranges": [
+          [
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            10,
+            0
+          ]
+        ]
+      }
     }
   ]
 }
