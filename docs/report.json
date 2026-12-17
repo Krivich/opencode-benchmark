@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-16T18:59:15.780Z",
+  "generatedAt": "2026-12-17T00:57:59.351Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1338,45 +1338,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-15",
+    "vs": "2026-12-16",
     "benchmarkIssueChanged": false,
-    "items": [
-      {
-        "kind": "added",
-        "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "added",
-        "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "added",
-        "model": "Muse Ember 1.1",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Muse Ember 1.1 Free",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Muse Spark 1.2 Contributor",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "Muse Spark 1.3 Contributor",
-        "from": null,
-        "to": null
-      }
-    ]
+    "items": []
   }
 }
