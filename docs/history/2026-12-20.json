@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-20T01:09:12.071Z",
+  "generatedAt": "2026-12-20T13:29:59.881Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1176,6 +1176,62 @@
       "peakHours": null
     },
     {
+      "model": "GLM-5.3 Fast",
+      "provider": "opencode-go",
+      "modelId": "glm-5.3-fast",
+      "score": null,
+      "priceUsdPerSession": 12.47208,
+      "mpPerSession": 62360.4,
+      "quotaUsd": 20,
+      "multiplier": 3,
+      "walletMultiplier": 2,
+      "sessionsPerMonth": 1,
+      "inputPerM": 2.8,
+      "outputPerM": 8.8,
+      "cacheReadPerM": 0.52,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.1864,
+        "cacheRead": 0.7381,
+        "cacheWrite": 0,
+        "output": 0.0755
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "Kimi K3.1 Pro Fast",
+      "provider": "opencode-go",
+      "modelId": "kimi-k3.1-pro-fast",
+      "score": null,
+      "priceUsdPerSession": 12.623419,
+      "mpPerSession": 63117.1,
+      "quotaUsd": 20,
+      "multiplier": 3,
+      "walletMultiplier": 2,
+      "sessionsPerMonth": 1,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "cacheReadPerM": 0.4,
+      "cacheWritePerM": 4,
+      "costSplit": {
+        "input": 0.2631,
+        "cacheRead": 0.5609,
+        "cacheWrite": 0.0064,
+        "output": 0.1696
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "Iceman Contributor Free",
       "provider": "opencode-go",
       "modelId": "iceman-contributor-free",
@@ -1340,6 +1396,19 @@
   "changes": {
     "vs": "2026-12-19",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "GLM-5.3 Fast",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "added",
+        "model": "Kimi K3.1 Pro Fast",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }
