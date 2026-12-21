@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-20T13:29:59.881Z",
+  "generatedAt": "2026-12-21T02:17:06.101Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1394,21 +1394,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-19",
+    "vs": "2026-12-20",
     "benchmarkIssueChanged": false,
-    "items": [
-      {
-        "kind": "added",
-        "model": "GLM-5.3 Fast",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "added",
-        "model": "Kimi K3.1 Pro Fast",
-        "from": null,
-        "to": null
-      }
-    ]
+    "items": []
   }
 }
