@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12T21:26:35.752Z",
+  "updated": "2026-12-21T19:13:53.173Z",
   "series": [
     {
       "series": "timetoact",
       "name": "TIMETOACT GROUP — LLM Benchmark",
       "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
-      "issues": 24,
+      "issues": 25,
       "index": "benchmarks/timetoact/index.json"
     }
   ]

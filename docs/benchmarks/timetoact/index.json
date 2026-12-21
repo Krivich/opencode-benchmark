@@ -2,8 +2,15 @@
   "series": "timetoact",
   "name": "TIMETOACT GROUP — LLM Benchmark",
   "indexUrl": "https://www.timetoact-group.at/en/insights/llm-benchmarks",
-  "updated": "2026-12-12T21:26:35.751Z",
+  "updated": "2026-12-21T19:13:53.173Z",
   "issues": [
+    {
+      "issue": "december-2026",
+      "file": "benchmarks/timetoact/december-2026.json",
+      "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/december-2026",
+      "rows": 58,
+      "generatedAt": "2026-12-21T19:13:53.020Z"
+    },
     {
       "issue": "november-2026",
       "file": "benchmarks/timetoact/november-2026.json",
@@ -23,21 +30,21 @@
       "file": "benchmarks/timetoact/september-2026.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/september-2026",
       "rows": 225,
-      "generatedAt": "2026-09-11T09:02:37.221Z"
+      "generatedAt": "2026-12-12T21:27:25.110Z"
     },
     {
       "issue": "august-2026",
       "file": "benchmarks/timetoact/august-2026.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/august-2026",
       "rows": 187,
-      "generatedAt": "2026-09-11T09:02:36.924Z"
+      "generatedAt": "2026-12-12T21:27:24.615Z"
     },
     {
       "issue": "july-2026",
       "file": "benchmarks/timetoact/july-2026.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/juli-2026",
       "rows": 169,
-      "generatedAt": "2026-09-11T09:02:36.678Z"
+      "generatedAt": "2026-12-12T21:27:24.128Z"
     },
     {
       "issue": "june-2026",
@@ -65,21 +72,21 @@
       "file": "benchmarks/timetoact/december-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/llm-benchmarks-december-2024",
       "rows": 118,
-      "generatedAt": "2026-09-11T09:02:35.444Z"
+      "generatedAt": "2026-12-12T21:27:20.363Z"
     },
     {
       "issue": "november-2024",
       "file": "benchmarks/timetoact/november-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/llm-benchmarks-november-2024",
       "rows": 108,
-      "generatedAt": "2026-09-11T09:02:35.206Z"
+      "generatedAt": "2026-12-12T21:27:19.843Z"
     },
     {
       "issue": "october-2024",
       "file": "benchmarks/timetoact/october-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/llm-benchmarks-oktober-2024",
       "rows": 103,
-      "generatedAt": "2026-09-11T09:02:34.920Z"
+      "generatedAt": "2026-12-12T21:27:19.397Z"
     },
     {
       "issue": "september-2024",
@@ -121,21 +128,21 @@
       "file": "benchmarks/timetoact/march-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/maerz-2024",
       "rows": 42,
-      "generatedAt": "2026-09-11T09:02:34.400Z"
+      "generatedAt": "2026-12-12T21:27:15.302Z"
     },
     {
       "issue": "february-2024",
       "file": "benchmarks/timetoact/february-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/februar-2024",
       "rows": 38,
-      "generatedAt": "2026-09-11T09:40:27.306Z"
+      "generatedAt": "2026-12-12T21:27:14.784Z"
     },
     {
       "issue": "january-2024",
       "file": "benchmarks/timetoact/january-2024.json",
       "url": "https://www.timetoact-group.at/en/insights/llm-benchmarks/jaenner-2024",
       "rows": 28,
-      "generatedAt": "2026-09-11T09:40:27.040Z"
+      "generatedAt": "2026-12-12T21:27:14.221Z"
     },
     {
       "issue": "december-2023",
