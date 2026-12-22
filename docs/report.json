@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-21T19:13:53.132Z",
+  "generatedAt": "2026-12-22T01:36:36.582Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1394,69 +1394,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-20",
-    "benchmarkIssueChanged": true,
-    "items": [
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
-        "from": 63,
-        "to": 70.8
-      },
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1214 (Peak)",
-        "from": 63,
-        "to": 70.8
-      },
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1214 Fast (Off-Peak)",
-        "from": 63,
-        "to": null
-      },
-      {
-        "kind": "score",
-        "model": "DeepSeek V4.1 Flash 1214 Fast (Peak)",
-        "from": 63,
-        "to": null
-      },
-      {
-        "kind": "score",
-        "model": "GLM-5.4",
-        "from": 89,
-        "to": 90.7
-      },
-      {
-        "kind": "score",
-        "model": "MiMo-V2.6-Flash",
-        "from": null,
-        "to": 89.9
-      },
-      {
-        "kind": "score",
-        "model": "MiniMax M3.1 Flash",
-        "from": null,
-        "to": 89.9
-      },
-      {
-        "kind": "score",
-        "model": "MiniMax M4",
-        "from": 76,
-        "to": 94.6
-      },
-      {
-        "kind": "score",
-        "model": "Muse Ember 1.1",
-        "from": 78,
-        "to": 95
-      },
-      {
-        "kind": "quota",
-        "model": "Step 5",
-        "from": 60,
-        "to": 15
-      }
-    ]
+    "vs": "2026-12-21",
+    "benchmarkIssueChanged": false,
+    "items": []
   }
 }
