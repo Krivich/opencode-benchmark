@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-22T01:36:36.582Z",
+  "generatedAt": "2026-12-22T16:56:14.963Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1044,6 +1044,34 @@
       "peakHours": null
     },
     {
+      "model": "Kimi K3.2 Flash",
+      "provider": "opencode-go",
+      "modelId": "kimi-k3.2-flash",
+      "score": null,
+      "priceUsdPerSession": 0.489796,
+      "mpPerSession": 3265.31,
+      "quotaUsd": 15,
+      "multiplier": 4,
+      "walletMultiplier": 1.5,
+      "sessionsPerMonth": 30,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0.3,
+      "costSplit": {
+        "input": 0.5086,
+        "cacheRead": 0.2169,
+        "cacheWrite": 0.0123,
+        "output": 0.2622
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
       "model": "MiMo-V2.6-Pro",
       "provider": "opencode-go",
       "modelId": "mimo-v2.6-pro",
@@ -1396,6 +1424,13 @@
   "changes": {
     "vs": "2026-12-21",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "Kimi K3.2 Flash",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }

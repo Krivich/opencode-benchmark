@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-21T19:13:53.132Z",
+  "generatedAt": "2026-12-22T16:56:14.963Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -589,6 +589,17 @@
       "cacheReadPerM": 0.4,
       "cacheWritePerM": 4,
       "quotaUsd": 20,
+      "peakHours": null
+    },
+    {
+      "model": "Kimi K3.2 Flash",
+      "provider": "opencode-go",
+      "modelId": "kimi-k3.2-flash",
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0.3,
+      "quotaUsd": 15,
       "peakHours": null
     }
   ]
