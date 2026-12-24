@@ -13,8 +13,9 @@ on:
     # UTC, every hour at :17. GitHub's cron scheduler is best-effort: triggers at the
     # start of the hour are delayed or dropped under load, and a top-of-hour 6-hourly
     # '0 */6 * * *' schedule silently degraded to ~1 run per 15h (stale heartbeat on
-    # the page). The pipeline is idempotent and ~20s per run, so scanning hourly at an
-    # off-peak minute costs little and a dropped trigger recovers within an hour.
+    # the page). Scanning hourly at an off-peak minute recovers to ~4-5 runs/day
+    # (~every 6h); the page's promised cadence (lib/core/pipeline.js UPDATE_EVERY_HOURS)
+    # must stay at 6h to match that observed delivery, not the hourly cron.
     # Format: minute hour day month dow
     - cron: '17 * * * *'
   push:
