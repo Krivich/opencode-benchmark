@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-23T23:10:40.755Z",
+  "generatedAt": "2026-12-24T03:25:38.616Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1455,27 +1455,8 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-22",
+    "vs": "2026-12-23",
     "benchmarkIssueChanged": false,
-    "items": [
-      {
-        "kind": "added",
-        "model": "SubQ Savant 1.4",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "added",
-        "model": "SubQ Savant 1.5",
-        "from": null,
-        "to": null
-      },
-      {
-        "kind": "removed",
-        "model": "SubQ Savant 1.4 Free",
-        "from": null,
-        "to": null
-      }
-    ]
+    "items": []
   }
 }
