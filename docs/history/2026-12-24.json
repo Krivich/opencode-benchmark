@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-24T03:25:38.616Z",
+  "generatedAt": "2026-12-24T11:39:49.313Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -884,7 +884,7 @@
       "peakHours": null
     },
     {
-      "model": "Hy4 flash",
+      "model": "Hy4.1 flash",
       "provider": "opencode-go",
       "modelId": "hy4-flash",
       "score": null,
@@ -1457,6 +1457,19 @@
   "changes": {
     "vs": "2026-12-23",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "added",
+        "model": "Hy4.1 flash",
+        "from": null,
+        "to": null
+      },
+      {
+        "kind": "removed",
+        "model": "Hy4 flash",
+        "from": null,
+        "to": null
+      }
+    ]
   }
 }

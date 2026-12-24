@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-23T23:10:40.754Z",
+  "generatedAt": "2026-12-24T11:39:49.313Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -442,7 +442,7 @@
       "peakHours": null
     },
     {
-      "model": "Hy4 flash",
+      "model": "Hy4.1 flash",
       "provider": "opencode-go",
       "modelId": "hy4-flash",
       "inputPerM": 0.07,
