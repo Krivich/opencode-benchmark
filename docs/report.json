@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-24T11:39:49.313Z",
+  "generatedAt": "2026-12-24T14:55:44.979Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -42,7 +42,7 @@
     "monthlyPoolUsd": 60
   },
   "refresh": {
-    "everyHours": 1,
+    "everyHours": 6,
     "anchorHourUtc": 0,
     "anchorMinuteUtc": 17
   },
