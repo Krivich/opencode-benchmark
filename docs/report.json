@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-28T02:54:31.873Z",
+  "generatedAt": "2026-12-28T22:38:00.598Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -912,44 +912,16 @@
       "peakHours": null
     },
     {
-      "model": "LongCat-2.5",
-      "provider": "opencode-go",
-      "modelId": "longcat-2.5",
-      "score": null,
-      "priceUsdPerSession": 0.483754,
-      "mpPerSession": 806.26,
-      "quotaUsd": 60,
-      "multiplier": 1,
-      "walletMultiplier": 6,
-      "sessionsPerMonth": 124,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
-      "cacheReadPerM": 0.006,
-      "cacheWritePerM": 0,
-      "costSplit": {
-        "input": 0.515,
-        "cacheRead": 0.2196,
-        "cacheWrite": 0,
-        "output": 0.2655
-      },
-      "matchedBenchmarkName": null,
-      "similarity": 0,
-      "tier": "NONE",
-      "benchmarkIssue": null,
-      "benchmarkFallback": false,
-      "peakHours": null
-    },
-    {
       "model": "SubQ Savant 1.4",
       "provider": "opencode-go",
       "modelId": "subq-savant-1.4",
       "score": null,
       "priceUsdPerSession": 0.313572,
-      "mpPerSession": 1045.24,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 95,
+      "mpPerSession": 522.62,
+      "quotaUsd": 60,
+      "multiplier": 1,
+      "walletMultiplier": 6,
+      "sessionsPerMonth": 191,
       "inputPerM": 0.1,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.01,
@@ -973,11 +945,11 @@
       "modelId": "subq-savant-1.5",
       "score": null,
       "priceUsdPerSession": 0.313572,
-      "mpPerSession": 1045.24,
-      "quotaUsd": 30,
-      "multiplier": 2,
-      "walletMultiplier": 3,
-      "sessionsPerMonth": 95,
+      "mpPerSession": 522.62,
+      "quotaUsd": 60,
+      "multiplier": 1,
+      "walletMultiplier": 6,
+      "sessionsPerMonth": 191,
       "inputPerM": 0.1,
       "outputPerM": 0.5,
       "cacheReadPerM": 0.01,
@@ -987,6 +959,34 @@
         "cacheRead": 0.5645,
         "cacheWrite": 0,
         "output": 0.1706
+      },
+      "matchedBenchmarkName": null,
+      "similarity": 0,
+      "tier": "NONE",
+      "benchmarkIssue": null,
+      "benchmarkFallback": false,
+      "peakHours": null
+    },
+    {
+      "model": "LongCat-2.5",
+      "provider": "opencode-go",
+      "modelId": "longcat-2.5",
+      "score": null,
+      "priceUsdPerSession": 0.483754,
+      "mpPerSession": 806.26,
+      "quotaUsd": 60,
+      "multiplier": 1,
+      "walletMultiplier": 6,
+      "sessionsPerMonth": 124,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "cacheReadPerM": 0.006,
+      "cacheWritePerM": 0,
+      "costSplit": {
+        "input": 0.515,
+        "cacheRead": 0.2196,
+        "cacheWrite": 0,
+        "output": 0.2655
       },
       "matchedBenchmarkName": null,
       "similarity": 0,
@@ -1457,6 +1457,19 @@
   "changes": {
     "vs": "2026-12-27",
     "benchmarkIssueChanged": false,
-    "items": []
+    "items": [
+      {
+        "kind": "quota",
+        "model": "SubQ Savant 1.4",
+        "from": 30,
+        "to": 60
+      },
+      {
+        "kind": "quota",
+        "model": "SubQ Savant 1.5",
+        "from": 30,
+        "to": 60
+      }
+    ]
   }
 }

@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-24T11:39:49.313Z",
+  "generatedAt": "2026-12-28T22:38:00.597Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -599,7 +599,7 @@
       "outputPerM": 0.5,
       "cacheReadPerM": 0.01,
       "cacheWritePerM": 0,
-      "quotaUsd": 30,
+      "quotaUsd": 60,
       "peakHours": null
     },
     {
@@ -610,7 +610,7 @@
       "outputPerM": 0.5,
       "cacheReadPerM": 0.01,
       "cacheWritePerM": 0,
-      "quotaUsd": 30,
+      "quotaUsd": 60,
       "peakHours": null
     }
   ]

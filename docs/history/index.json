@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:54:31.873Z",
+  "updated": "2026-12-28T22:38:00.598Z",
   "snapshots": [
     {
       "date": "2026-09-08",
@@ -828,10 +828,10 @@
     {
       "date": "2026-12-28",
       "file": "history/2026-12-28.json",
-      "generatedAt": "2026-12-28T02:54:31.873Z",
+      "generatedAt": "2026-12-28T22:38:00.598Z",
       "models": 43,
       "best": "Muse Ember 1.1 · 0.435",
-      "changes": 0
+      "changes": 2
     }
   ]
 }
