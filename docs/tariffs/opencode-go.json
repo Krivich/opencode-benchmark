@@ -18,7 +18,7 @@
     "contextTokensPerTurn": 126938,
     "monthlyPoolUsd": 60
   },
-  "generatedAt": "2026-12-30T17:44:27.173Z",
+  "generatedAt": "2026-12-30T23:44:26.227Z",
   "tariffs": [
     {
       "model": "DeepSeek V4.1 Flash 1214 (Off-Peak)",
@@ -557,28 +557,6 @@
           ]
         ]
       }
-    },
-    {
-      "model": "GLM-5.3 Fast",
-      "provider": "opencode-go",
-      "modelId": "glm-5.3-fast",
-      "inputPerM": 2.8,
-      "outputPerM": 8.8,
-      "cacheReadPerM": 0.52,
-      "cacheWritePerM": 0,
-      "quotaUsd": 20,
-      "peakHours": null
-    },
-    {
-      "model": "Kimi K3.1 Pro Fast",
-      "provider": "opencode-go",
-      "modelId": "kimi-k3.1-pro-fast",
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "cacheReadPerM": 0.4,
-      "cacheWritePerM": 4,
-      "quotaUsd": 20,
-      "peakHours": null
     },
     {
       "model": "Kimi K3.2 Flash",
