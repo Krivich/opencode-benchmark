@@ -1,6 +1,6 @@
 {
   "$schema": "https://krivich.github.io/opencode-benchmark/report.schema.json",
-  "generatedAt": "2026-12-29T04:41:39.634Z",
+  "generatedAt": "2026-12-30T01:58:30.599Z",
   "generator": {
     "name": "opencode-benchmark",
     "page": "https://krivich.github.io/opencode-benchmark/",
@@ -1455,7 +1455,7 @@
     }
   ],
   "changes": {
-    "vs": "2026-12-28",
+    "vs": "2026-12-29",
     "benchmarkIssueChanged": false,
     "items": []
   }
